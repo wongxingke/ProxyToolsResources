@@ -85,7 +85,8 @@ https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3
 https://tgbot-sub.sharewithyou.dpdns.org/live/8TayArHEuZwUOT9r-EsMCzY6j0lu3i7-09KxID9sLLxGkYuDJ_RMGND29FtAkg2U0Q-d38UFU0rciMlvrYgqKVaDe1GaqGkWerpF_06Zdahh5xlz2bGi1EUNYUdUf_6BjMcd1XawT-0H5rempHoku4oi0oZJ_iGmstJTFUfYAHr0jRnEDYGDelI3aMywHqCuI38VG7XJ8SgqpZ9J4xmucGh-wyENZDFuG8wORZY8_u3oHmdugaT22ELAuFJKxDD6BL7mG-nW475-o7o5cf1qCLlkzOmq7jvFfBCetNv3tK8PiH4GmTkFCBUUo-DyrmQrZhad.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="FoxNewsChannel.us" tvg-name="Fox News Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-news-us.png" group-title="政治经济" source="IPTVorg" x-origin-name="Fox News Channel" x-quality="1080P",Fox News Channel
 https://tvsen6.aynaott.com/foxnews/index.m3u8
-#EXTINF:-1 tvg-id="FoxNewsChannel.us" tvg-name="Fox News Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-news-us.png" group-title="政治经济" source="IPTVorg" x-origin-name="Fox News Channel",Fox News Channel
+#EXTINF:-1 tvg-id="FoxNewsChannel.us" tvg-name="Fox News Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-news-us.png" group-title="政治经济" source="IPTVorg" x-origin-name="Fox News Channel" http-referrer="https://usnewson.com",Fox News Channel
+#EXTVLCOPT:http-referrer=https://usnewson.com
 https://p14.usnlive.com/stream/foxnews.m3u8
 #EXTINF:-1 tvg-id="FoxBusinessNetwork.us" tvg-name="Fox Business" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-business-us.png" group-title="政治经济" source="Gary_s_club",Fox Business
 https://tgbot-sub.sharewithyou.dpdns.org/live/vFQlR5_NrCDnbFxJ7gqmWWqVxCrN1oXWiYgX-eRkKf8Z43o-8X4waSXGb3JE2DwxmLxzco4zw1e6aGTlq806rdshOY3zI0xpdtA0wJqn-0fzerbZy_gZYaeebpuV-Q7IArkfHLfj3Sa3nutxuc6yKfw-SJLUxUv5uFHf_ZmkncZA_7Elm1A3DXrqXpPv0YRpMGVViAU-hRXUFpe2gBabJYutyo7CBneZxbQ0Ia8XDyNs9nZ8RamSB1nXyTR9Qc3afv244Kl_wBc-VnqnN9OrO1eeKN2wqRO7NdZyw01X_XA0lUQn_-wDZcpVqEfuH7E.m3u8?u=5834683481
@@ -243,13 +244,15 @@ http://cdn5.163189.xyz/163189/wxxw
 http://cdn5.163189.xyz/163189/wxxwt
 #EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="Gary_s_club",Phoenix InfoNews
 https://tgbot-sub.sharewithyou.dpdns.org/live/NSwSGmbUqYEKwMN9qpCaj4ndxnx2cD7lP6igOS-stZXBY-afVcvyKKGG1W_ZxaYEAN-e91pHM3TgaZbeKmgc8uc3JCL2BjqSw8tyAcy5-bvGPD1c0CZJHP-t4UexyaPlpKy_tjLYy3e83O47XbX6vO8E7RcEm9pHFTbgHOMKqkc5KnSF5Y5NDw64Q82mW64yqJ5wLJqQg0fBLVHTeiBCCrmG1uGuNFhdcxoyo7cw7EoRIjTcV5rPMp9khc0YweO8p7Oty3EXHfviwk6eBRSkmON_UwqApGlb2y2qtYuTMiDWl5SQt3EO5Q.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="Yang1989" x-origin-name="鳳凰衛視·資訊「72小时回看」",Phoenix InfoNews
+#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="Yang1989" x-origin-name="鳳凰衛視·資訊「72小时回看」" http-user-agent="okhttp/3.8",Phoenix InfoNews
+#EXTVLCOPT:http-user-agent=okhttp/3.8
 https://iptv.yang-1989.xyz/hk/ppdehr.m3u8
 #EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="QD" x-origin-name="凤凰资讯",Phoenix InfoNews
 http://cdn5.163189.xyz/163189/fhzx
 #EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="Gary_s_club",Phoenix Chinese Channel
 https://tgbot-sub.sharewithyou.dpdns.org/live/WE1lxpWf2qPWS32z-Ii6k2c0RxSRKHQU7qIWEIO-_Qk1LGhVHLmuzxE2Vl-RalCtMBGzEGqaS1Z6D-kSkXQd1AT7mGnb8M2DKS58ftVN9qhSd0lBlbANts8FwdhdYZcudyPEcdV1bajOrTjX3C4VW_HHQC4Gcx7D7TztHRJKmS6hnVfPfid6I3MureYvpwKj910loroCh4n8F3ixntjbkSroMXnC5DHCxTX8LUwH4UwupX0H50JLVslE7aSgwyLi4e9BUhHElbYgfJLSXStGAuk07fENjTox112xCRjVr0FqM0-L_U8fsA.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="Yang1989" x-origin-name="鳳凰衛視·中文「72小时回看」",Phoenix Chinese Channel
+#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="Yang1989" x-origin-name="鳳凰衛視·中文「72小时回看」" http-user-agent="okhttp/3.8",Phoenix Chinese Channel
+#EXTVLCOPT:http-user-agent=okhttp/3.8
 https://iptv.yang-1989.xyz/hk/t4yuxh.m3u8
 #EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="QD" x-origin-name="凤凰中文",Phoenix Chinese Channel
 http://cdn5.163189.xyz/163189/fhzw
@@ -339,7 +342,8 @@ http://181.78.211.244:8005/play/a0cc/index.m3u8
 https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMayadeenTV.lb" tvg-name="Al Mayadeen TV" tvg-logo="https://i.imgur.com/GtQOKeW.png" group-title="政治经济" source="IPTVorg" x-origin-name="Al Mayadeen",Al Mayadeen TV
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PressTV.ir" tvg-name="Press TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" group-title="政治经济" source="IPTVorg" x-origin-name="Press TV" x-quality="720P",Press TV
+#EXTINF:-1 tvg-id="PressTV.ir" tvg-name="Press TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" group-title="政治经济" source="IPTVorg" x-origin-name="Press TV" x-quality="720P" http-referrer="https://odysee.com/",Press TV
+#EXTVLCOPT:http-referrer=https://odysee.com/
 https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/master.m3u8
 #EXTINF:-1 tvg-id="PressTV.ir" tvg-name="Press TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" group-title="政治经济" source="IPTVorg" x-origin-name="Press TV",Press TV
 https://live.presstv.co.uk/hls/presstv.m3u8
@@ -361,7 +365,9 @@ https://live.koryocdn.org/kctv/index.m3u8
 https://tgbot-sub.sharewithyou.dpdns.org/live/xEPeXNEHMRxxK_Uy7xXi_ZjiTrvLEx3pJrKXH_u5gVYsPtwFSnRLVVXzmJS1r0Ix2HFAvVhIyRVYd_RmwUrBFeKszvusCPjrJ1FV3VktJEN-Y3uFeFslIchR5dkn3oFPIi8nkH34t6W76u9J6b_XDuMn33c8RozkWJCr5dEpy07Od0HccN4gX9828OMh6lFB_eM1wKyaH--wm8AByRoD54uMIhSadJ_hatgB9VpmhgkNPEmcbb_MP25jyYc7f9kUBq5gMukQBCHCbtpg9v6-q8QkZa2c4xvdAQ3HT9v1Jg2hm1cOOfbqIOU.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="MSNOW.us" tvg-name="MS NOW" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/ms-now-us.png" group-title="政治经济" source="IPTVorg" x-origin-name="MS NOW",MS NOW
 https://tvsen6.aynaott.com/msnbc/index.m3u8
-#EXTINF:-1 tvg-id="MSNOW.us" tvg-name="MS NOW" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/ms-now-us.png" group-title="政治经济" source="IPTVorg" x-origin-name="MS NOW",MS NOW
+#EXTINF:-1 tvg-id="MSNOW.us" tvg-name="MS NOW" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/ms-now-us.png" group-title="政治经济" source="IPTVorg" x-origin-name="MS NOW" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0" http-referrer="https://usnewson.com/",MS NOW
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
+#EXTVLCOPT:http-referrer=https://usnewson.com/
 https://p13.usnlive.com/stream/msnbc.m3u8
 #EXTINF:-1 tvg-id="NewsNation.us2" tvg-name="NewsNation" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/news-nation-us.png" group-title="政治经济" source="Gary_s_club",NewsNation
 https://tgbot-sub.sharewithyou.dpdns.org/live/yOsNgCsMnDwGUBJ2rT_2w2gs87oQygnngTcoXAcy3MUcrovEljuKv3GMNfC3MaBTIlZyBRTkkdB-_dotFeod62Pt0dkx1WRRRRutwUm1iS7HT2WszH63KQie00Hw39wZ2PDdM09AKWm-k8mUNSjriJvI1fZM7y6ZfHJ27ESFnsn2BQRzrKuJ7Qdt9rLXov5qVtLHOV_2tIeZTD2GQjdcm8UyQr80MDGoheDAWqV_VQN9jV-5yzyPlj1bryrljkX5TgFCyiqD3I3xh38-fCpRLDSXc2GKVSlomyCUEhCZrp2FAPIhWphCBCq2.m3u8?u=5834683481
@@ -533,13 +539,17 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/97KyBnOzEeS1FAJRVmS6WLLqQnia4ywmFh
 https://tgbot-sub.sharewithyou.dpdns.org/live/AHzzley22o_3T7S4Qmu8HUS-LlpvxCWA-jDB8blq3I0f7ndYZwxkB-WclEd6JG5JMqpYm1AcZ6VjVW-mOfpBkqOxhbuS7jBzuX2pLHG_ae9KaOBhva5OeMmbm4K6UO33564CHSltHQ-eDLxb9HXTC6Y13gjPEKRI3JWxEIjNslxmNdLZU2py4Nq6rnVhh1nNot3O-1hG5MQBwhMflrQemEFxNao9zXv_7hx38ujVkALo7T5rVJKXxFWpwWGXFjFWcG1JaDXCII8HYJYNvUz3_A_21jMGXVGEjq5YfYF5Wb-B7nUInqlhHdpus6ji.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="SkySportsF1.uk" tvg-name="Sky Sports F1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-f1-uk.png" group-title="体育赛事" source="Gary_s_club",Sky Sports F1
 https://tgbot-sub.sharewithyou.dpdns.org/live/DugTQ3hovYbLXFO2hmyqPRxjMX-uWqwH7aPnFJRaQdeHM6gCaD8V2prweWmiCrc5zBrogMz_spjP0VlCu6hbyu19IhrK46r4YrTTtAN-lkE6_NYIxVvKI1C19TW-UMdBen_Z2HOCPDyLhzpQNRu_l4Yc6um6NTi5VyglcKTzePWLze1vzcCrco2_avnqmG54kfgmvP0oUS9qMHgOjboAKgRFDVFceqpbPynmEq2bRXqwJb0NZ4zcpXcIcXGsmZdaVUiCgQgtUfrYtNNius6CrwqXi9hrh0hHuKktGq4qWMGAbWXuMbb9mf7a.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="SkySportsF1.uk" tvg-name="Sky Sports F1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-f1-uk.png" group-title="体育赛事" source="IPTVorg" x-origin-name="Sky Sports F1" x-quality="720P",Sky Sports F1
+#EXTINF:-1 tvg-id="SkySportsF1.uk" tvg-name="Sky Sports F1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-f1-uk.png" group-title="体育赛事" source="IPTVorg" x-origin-name="Sky Sports F1" x-quality="720P" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36" http-referrer="https://stmify.com/",Sky Sports F1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stmify.com/
 https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8
 #EXTINF:-1 tvg-id="SkySp.Golf.HD.uk" tvg-name="Sky Sports Golf" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-sports-golf-uk.png" group-title="体育赛事" source="Gary_s_club",Sky Sports Golf
 https://tgbot-sub.sharewithyou.dpdns.org/live/qKhn13cXcUZgyiuUP840S0AH7nNGGdGBIi55F4DoTaRS3_C45aqSMOdruDt-hgmlP7JZvGvyO9kIvPUxbAUKxkkVLjyYKcHznA5iPKO3H4buCIv5xJ4uHR296YQELn2M3UlnYiLX6Mnz3_ZD2NxOvO23v_v7LqCoCVAGt-3uT3C5QlHOPD6EY9XLv_XwgdU7cI2hMpxXzEmLxWU2d6UzSSxuOZ3hsRVWTzaVmIoHNPFzV2djoW0ldyHJShvLuqASGwWPYnQSlFZ9RAKevfO4O0g-2GLXhtRmICCzMyhybTKMphtOi_RU1bHi5CQ.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="SkySportsNews.uk" tvg-name="Sky Sports News" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/sky-sports-news-uk.png?raw=true" group-title="体育赛事" source="Gary_s_club",Sky Sports News
 https://tgbot-sub.sharewithyou.dpdns.org/live/m3dMojDB7MTxoahg2Ci77R1-BYxtwtKkCBlV7Z8kPzui3cJVgV3j3o_9YAImg5hZLySxIZUpLwZWerdOMB567rHoCfC1iEDuySkhpkIYcKmAxC6OM6HG9m0JW4JOR7BAd3n73x-4y96NswLX5TpYTKbS6ejrVO-QNCSAEt9HpRUV0LxZfu737W47pTOL3ZM6MPQ6iX8FLx6Jcm8lRP3sUi2hMSTYlunE4AtI8S3A51LTBHZR73VYHU-yauFsRTqBkJpGWsQOEbdUgORrokuHE9YSZ2r_mcywNekibpUecv-T4DQzsYf6r3rh8ichCw.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="SkySportsNews.uk" tvg-name="Sky Sports News" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/sky-sports-news-uk.png?raw=true" group-title="体育赛事" source="IPTVorg" x-origin-name="Sky Sports News",Sky Sports News
+#EXTINF:-1 tvg-id="SkySportsNews.uk" tvg-name="Sky Sports News" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/sky-sports-news-uk.png?raw=true" group-title="体育赛事" source="IPTVorg" x-origin-name="Sky Sports News" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" http-referrer="https://stmify.com/",Sky Sports News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stmify.com/
 https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8
 #EXTINF:-1 tvg-id="Sky.Sport.1.de" tvg-name="Sky Sport 1 DE" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/germany/sky-sport/sky-sport-1-de.png?raw=true" group-title="体育赛事" source="Gary_s_club",Sky Sport 1 DE
 https://tgbot-sub.sharewithyou.dpdns.org/live/dp-zqM5bpGO-z55Qg1tSg2xqzDV8bijjzqoPT4VZd3N4IYLh3ggxcH7FuU83VIzdQxzuNSJV0ZYPeYNQ4gh9BtNOoizQcIwqkRX_8RFN1sAmCds7zYPJK4Zxd2Dte0NRSWX58bZzSBUniThhqF0G31WzWzKKuDTcBqZolhbVCd4E4-sA-v9gZOhz4dmKAtycrAbqCTLQyOP6ZCdCODOPlq5hvekYq8LF8yl-L1x82FucscX9KZlDpdl4qT7ubheZKHLCcUFMCMYfjKWW4lBRxcJQKx_G08E5TXbYcR0wxIt5Xf1x47eDrhKA.m3u8?u=5834683481
@@ -1337,7 +1347,8 @@ http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 https://wer.hopslan.com/dmaxX/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.de" tvg-name="DMAX DE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="自然人文" source="IPTVorg" x-origin-name="DMAX",DMAX DE
 http://5.180.164.197:8080/DMAX/index.m3u8
-#EXTINF:-1 tvg-id="DMAX.es" tvg-name="DMAX ES" tvg-logo="https://i.imgur.com/En2sLlW.png" group-title="自然人文" source="IPTVorg" x-origin-name="DMAX",DMAX ES
+#EXTINF:-1 tvg-id="DMAX.es" tvg-name="DMAX ES" tvg-logo="https://i.imgur.com/En2sLlW.png" group-title="自然人文" source="IPTVorg" x-origin-name="DMAX" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",DMAX ES
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://90.163.85.113:8093/stream/51/index.m3u8
 #EXTINF:-1 tvg-id="ScienceVieTV.fr" tvg-name="Science & Vie TV" tvg-logo="https://i.imgur.com/9ELsSMI.png" group-title="自然人文" source="IPTVorg" x-origin-name="Science & Vie TV" x-quality="720P",Science & Vie TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
@@ -1427,7 +1438,8 @@ http://103.190.232.129/stream/tvb/style/master.m3u8?p=967e33767f592e1aaf3d4019f3
 http://103.190.232.129/stream/tvb/style?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg
 #EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Rai Storia" x-quality="1080P",Rai Storia
 http://team-tv.co:81/raistoria/index.m3u8
-#EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Rai Storia" x-quality="1080P",Rai Storia
+#EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Rai Storia" x-quality="1080P" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",Rai Storia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://d3k8wzt41aflvx.cloudfront.net/RAIStoria/Live.m3u8
 #EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Rai Storia",Rai Storia
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990
@@ -1465,19 +1477,23 @@ https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8
 https://shift03.isp.bg/BNT2_HD/index.m3u8
 #EXTINF:-1 tvg-id="BNT2.bg" tvg-name="BNT 2" tvg-logo="https://i.imgur.com/FyTUr9Q.png" group-title="文化艺术" source="IPTVorg" x-origin-name="BNT 2" x-quality="1080P",BNT 2
 http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_2/index.m3u8
-#EXTINF:-1 tvg-id="BNT2.bg" tvg-name="BNT 2" tvg-logo="https://i.imgur.com/FyTUr9Q.png" group-title="文化艺术" source="IPTVorg" x-origin-name="BNT 2",BNT 2
+#EXTINF:-1 tvg-id="BNT2.bg" tvg-name="BNT 2" tvg-logo="https://i.imgur.com/FyTUr9Q.png" group-title="文化艺术" source="IPTVorg" x-origin-name="BNT 2" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",BNT 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a049
 #EXTINF:-1 tvg-id="BNT1.bg" tvg-name="BNT 1" tvg-logo="https://i.imgur.com/7JU9b5j.png" group-title="文化艺术" source="IPTVorg" x-origin-name="BNT 1" x-quality="1080P",BNT 1
 https://shift03.isp.bg/BNT1_HD/index.m3u8
 #EXTINF:-1 tvg-id="BNT1.bg" tvg-name="BNT 1" tvg-logo="https://i.imgur.com/7JU9b5j.png" group-title="文化艺术" source="IPTVorg" x-origin-name="BNT 1" x-quality="1080P",BNT 1
 http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_1/index.m3u8
-#EXTINF:-1 tvg-id="BNT1.bg" tvg-name="BNT 1" tvg-logo="https://i.imgur.com/7JU9b5j.png" group-title="文化艺术" source="IPTVorg" x-origin-name="BNT 1",BNT 1
+#EXTINF:-1 tvg-id="BNT1.bg" tvg-name="BNT 1" tvg-logo="https://i.imgur.com/7JU9b5j.png" group-title="文化艺术" source="IPTVorg" x-origin-name="BNT 1" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",BNT 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a046
 #EXTINF:-1 tvg-id="SuspilneKultura.ua" tvg-name="Suspilne Kultura" tvg-logo="https://i.imgur.com/hHMJV8e.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Suspilne. Kultura",Suspilne Kultura
 https://cdn15.live-tv.cloud/suspilne/kultura-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="RTP2.pt" tvg-name="RTP 2" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp2_2026.png" group-title="文化艺术" source="IPTVorg" x-origin-name="RTP 2" x-quality="720P",RTP 2
+#EXTINF:-1 tvg-id="RTP2.pt" tvg-name="RTP 2" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp2_2026.png" group-title="文化艺术" source="IPTVorg" x-origin-name="RTP 2" x-quality="720P" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0",RTP 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="RTPMemoria.pt" tvg-name="RTP Memória" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpmemoria_2026.png" group-title="文化艺术" source="IPTVorg" x-origin-name="RTP Memória",RTP Memória
+#EXTINF:-1 tvg-id="RTPMemoria.pt" tvg-name="RTP Memória" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpmemoria_2026.png" group-title="文化艺术" source="IPTVorg" x-origin-name="RTP Memória" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0",RTP Memória
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TRT2.tr" tvg-name="TRT 2" tvg-logo="https://i.imgur.com/iOCQdyD.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TRT 2",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
