@@ -155,10 +155,12 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/-j_QRjlYBzWqxmXjQyI6XyzMI7wkJvkfrW
 http://31.148.48.15/RT_HD/index.m3u8
 #EXTINF:-1 tvg-id="RT.ru" tvg-name="RT" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/russia-today-int.png?raw=true" group-title="政治经济" source="IPTVorg" x-origin-name="RT" x-quality="720P",RT
 http://212.5.144.156:8080/rt/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="政治经济" source="IPTVorg" x-origin-name="Russia-24 HD" x-quality="1080P",Russia-24
-http://77.232.131.211/Rossiya24/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="政治经济" source="IPTVorg" x-origin-name="Russia-24" x-quality="1080P",Russia-24
-https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Channel One Russia" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="政治经济" source="IPTVorg" x-origin-name="Channel One Europa" x-quality="1080P",Channel One Russia
+https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Channel One Russia" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="政治经济" source="IPTVorg" x-origin-name="Первый канал" x-quality="1080P",Channel One Russia
+http://31.148.48.15/Pervii_kanal_HD/index.m3u8
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Channel One Russia" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="政治经济" source="IPTVorg" x-origin-name="Channel One HD" x-quality="720P",Channel One Russia
+https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-name="TeleSUR" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="政治经济" source="IPTVorg" x-origin-name="Telesur English HD" x-quality="1080P",TeleSUR
 https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-name="TeleSUR" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="政治经济" source="IPTVorg" x-origin-name="Telesur HD" x-quality="1080P",TeleSUR
