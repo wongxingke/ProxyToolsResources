@@ -93,6 +93,8 @@ https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
 #EXTINF:-1 tvg-id="SkyNewsArabia.ae" tvg-name="Sky News Arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="政治经济" source="IPTVorg" x-origin-name="Sky News Arabia" x-quality="1080P",Sky News Arabia
 https://stream.skynewsarabia.com/ott/ott.m3u8
+#EXTINF:-1 tvg-id="AsharqNews.sa" tvg-name="Asharq News" tvg-logo="https://i.imgur.com/bqRC3sl.png" group-title="政治经济" source="IPTVorg" x-origin-name="Asharq News" x-quality="1080P",Asharq News
+https://live-news.asharq.com/asharq.m3u8
 #EXTINF:-1 tvg-id="AlMayadeenTV.lb" tvg-name="Al Mayadeen TV" tvg-logo="https://i.imgur.com/GtQOKeW.png" group-title="政治经济" source="IPTVorg" x-origin-name="Al Mayadeen",Al Mayadeen TV
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="i24NEWSEnglishWorld.il" tvg-name="i24NEWS English World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" group-title="政治经济" source="IPTVorg" x-origin-name="i24NEWS English World" x-quality="1080P",i24NEWS English World
@@ -187,8 +189,6 @@ https://jmp2.uk/stvp-INBC2800001D8
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8
 #EXTINF:-1 tvg-id="AfricanewsEnglish.fr" tvg-name="Africanews English" tvg-logo="https://i.imgur.com/5UxU4zc.png" group-title="政治经济" source="IPTVorg" x-origin-name="Africanews English" x-quality="720P",Africanews English
 https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
-#EXTINF:-1 tvg-id="AfricanewsFrench.fr" tvg-name="Africanews French" tvg-logo="https://i.imgur.com/5UxU4zc.png" group-title="政治经济" source="IPTVorg" x-origin-name="Africanews French" x-quality="720P",Africanews French
-https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
 #EXTINF:-1 tvg-id="SABCNews.za" tvg-name="SABC News" tvg-logo="https://i.imgur.com/liLta8j.png" group-title="政治经济" source="IPTVorg" x-origin-name="SABC News" x-quality="720P",SABC News
 https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
 #EXTINF:-1 tvg-id="ABCNews.au" tvg-name="ABC News AU" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/australia/abc-news-au.png?raw=true" group-title="政治经济" source="Gary_s_club",ABC News AU
