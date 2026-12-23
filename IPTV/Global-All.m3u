@@ -155,6 +155,10 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/-j_QRjlYBzWqxmXjQyI6XyzMI7wkJvkfrW
 http://31.148.48.15/RT_HD/index.m3u8
 #EXTINF:-1 tvg-id="RT.ru" tvg-name="RT" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/russia-today-int.png?raw=true" group-title="政治经济" source="IPTVorg" x-origin-name="RT" x-quality="720P",RT
 http://212.5.144.156:8080/rt/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="政治经济" source="IPTVorg" x-origin-name="Russia-24 HD" x-quality="1080P",Russia-24
+http://77.232.131.211/Rossiya24/index.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="政治经济" source="IPTVorg" x-origin-name="Russia-24" x-quality="1080P",Russia-24
+https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-name="TeleSUR" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="政治经济" source="IPTVorg" x-origin-name="Telesur English HD" x-quality="1080P",TeleSUR
 https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-name="TeleSUR" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="政治经济" source="IPTVorg" x-origin-name="Telesur HD" x-quality="1080P",TeleSUR
@@ -163,8 +167,10 @@ https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 http://181.78.211.244:8005/play/a0cc/index.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-name="TeleSUR" tvg-logo="https://i.imgur.com/P50VjRX.png" group-title="政治经济" source="IPTVorg" x-origin-name="Telesur English",TeleSUR
 https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
-#EXTINF:-1 tvg-id="CNNenEspanol.us" tvg-name="CNN en Español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="政治经济" source="IPTVorg" x-origin-name="CNN en Espanol" x-quality="1080P",CNN en Español
-https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="GloboNews.br" tvg-name="GloboNews" tvg-logo="https://i.imgur.com/3yZyaCm.png" group-title="政治经济" source="IPTVorg" x-origin-name="GloboNews" x-quality="1080P",GloboNews
+http://79.127.238.228:14093
+#EXTINF:-1 tvg-id="C5N.ar" tvg-name="C5N" tvg-logo="https://i.imgur.com/5ZNZYjO.png" group-title="政治经济" source="IPTVorg" x-origin-name="C5N" x-quality="1080P",C5N
+http://200.50.155.180:8010/play/a0h22/index.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World Japan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/NHK_World-Japan_TV.svg/960px-NHK_World-Japan_TV.svg.png" group-title="政治经济" source="Gary_s_club",NHK World Japan
 https://tgbot-sub.sharewithyou.dpdns.org/live/MzkjRB6Xm32XuXpFhc-5YqE9Y9TWBk4_nFbnj2KBjEpo5KAaKy2MQHVXzMyNiAjfI1yQcwEMaJMwakcF0iP5r8VHVSnp26J26sYSu8mVoouhwiSrcX3LbZRkAxH1__CRstSELCYJKkYKsuivjuZGH2vIWv0suVUeE0sD05NfXBVXaaHyPI1PoAxRBPf7CTavOHcK8kZke6vVXBvG_A3opmOoQ-IuslDV2lYe9wtvCLj6wo51966KBaj4u6flIJgHdp3B06_VQ_ciAG0K5pDWQpkX7vDSPXfpz5eHijisMBIPmQgFQzSo26pHtXJmpad7sQxfKQ.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World Japan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/NHK_World-Japan_TV.svg/960px-NHK_World-Japan_TV.svg.png" group-title="政治经济" source="IPTVorg" x-origin-name="NHK World-Japan HD" x-quality="1080P",NHK World Japan
@@ -191,12 +197,6 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
 #EXTINF:-1 tvg-id="SABCNews.za" tvg-name="SABC News" tvg-logo="https://i.imgur.com/liLta8j.png" group-title="政治经济" source="IPTVorg" x-origin-name="SABC News" x-quality="720P",SABC News
 https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
-#EXTINF:-1 tvg-id="ABCNews.au" tvg-name="ABC News AU" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/australia/abc-news-au.png?raw=true" group-title="政治经济" source="Gary_s_club",ABC News AU
-https://tgbot-sub.sharewithyou.dpdns.org/live/6QjB9hR8U0hRW8Z6jVtWH3Y9VuxW5ScmiU7bKPLgjVaa8kRhxTKSFpgDPQpboMySy_dySl1O0y2QcLiepX34FzfIRC7foh9uDycP5Knm1KeYwCy6Yb6D_cAmdyXqdUD14tCJ1flZC8RF3Ecc4tgrZrd1CRWvgEsitHHFp4JjEWhdiWt6JcbUx4zIGp5PgsY6XP8JSqi-UJ4f-t8RuN2GUvpRshc.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="ABCNews.au" tvg-name="ABC News AU" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/australia/abc-news-au.png?raw=true" group-title="政治经济" source="Gary_s_club",ABC News AU
-https://tgbot-sub.sharewithyou.dpdns.org/live/zN8QEFgjVdIef4_En1Nh72o44NnfQx9EaZtRkevhN7_UnzQfssWDnipHcWVpurAxuEsQkl1v3g1V0k-sngD2-y8L1kDLOT9I_uUp_xUtWg4OU-w1OT7d7LM9lGXjqNsa46MyymayefhgUPMynWQMsBRux0PDoH_XUuWub5X8-h1Wq2b6umSrhaNE9hgbJ_wyw-udu4hnKk-NXWD_XpR8Xae3Nz_H8zEFe9wl9KaevthUqoE6Vxp_0Yel4GL6cHRzOvi_0c2ftu9pjIiHm-WMuDbejjrqCXo.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="ABCNews.au" tvg-name="ABC News AU" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/australia/abc-news-au.png?raw=true" group-title="政治经济" source="IPTVorg" x-origin-name="ABC News" x-quality="720P",ABC News AU
-https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 #EXTINF:-1 tvg-id="CBCNewsNetwork.ca" tvg-name="CBC News Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cbc-news-network-ca.png" group-title="政治经济" source="Gary_s_club",CBC News Network
 https://tgbot-sub.sharewithyou.dpdns.org/live/eUtvGQRicQdXfbeL727CDt9rk4J1dOa5s14FUAfWV6b9BUQRoFL5WAUXRuz6eYcWJtGnhVN14jW0qLQNXCpxokKOkgV9b0XlLVOUdL9cy-WWVhAW0a5GbDT7P0taHKWcdn-KumTJmMIsnenmr68j0Zuy7nvQxbcZ_zukM3FXClGc8n8jvFGNdzhB6QHU7dWcC3LSTJ0wzImgzf1be_1il9X9PsuSfpOzmsOy-m0tkE5vy92XNobmzRCyfdQjJtQkrePgnRzJb_gA0WBNiaPlj-kx5unmQWaOV6LNc7QgoElJi_XJcQdu61sV02He91-KKym0.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="CBCNewsNetwork.ca" tvg-name="CBC News Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cbc-news-network-ca.png" group-title="政治经济" source="IPTVorg" x-origin-name="CBC News Network" x-quality="1080P",CBC News Network
@@ -233,8 +233,6 @@ http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 https://live.wcetv.com/hls/master-ttvnews.m3u8
 #EXTINF:-1 tvg-id="SETNews.tw" tvg-name="SET News" tvg-logo="https://i.imgur.com/EGVbAvJ.png" group-title="政治经济" source="IPTVorg" x-origin-name="SET News (三立新聞)" x-quality="1080P",SET News
 http://seb.sason.top/sc/sllive_fhd.m3u8
-#EXTINF:-1 tvg-id="TVBSNews.tw" tvg-name="TVBS News" tvg-logo="https://i.imgur.com/171lwfg.png" group-title="政治经济" source="IPTVorg" x-origin-name="TVBS News (TVBS新聞台)",TVBS News
-http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 #EXTINF:-1 tvg-id="CTSNews.tw" tvg-name="CTS News" tvg-logo="https://i.imgur.com/V1EVtRm.png" group-title="政治经济" source="IPTVorg" x-origin-name="CTS News (華視新聞資訊)",CTS News
 http://seb.sason.top/sc/hsxw_fhd.m3u8
 #EXTINF:-1 tvg-id="KCTV" tvg-name="Korean Central Television" tvg-logo="https://koryofront.org/kctv-logo.png" group-title="政治经济" source="KoryoFront",Korean Central Television
