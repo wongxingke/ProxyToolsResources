@@ -211,30 +211,26 @@ https://mumbai-edge.smartplaytv.in/AfricaNews/index.m3u8
 https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
 #EXTINF:-1 tvg-id="TVB.News.hk" tvg-name="TVB News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-news-channel-hk.png" group-title="政治经济" source="Gary_s_club",TVB News
 https://tgbot-sub.sharewithyou.dpdns.org/live/lAClxlXKesfsB23zfk2_bVF9RXZV3jz_iz7D0tkp_vQWPY7dJ0sMPuxZBu3Wiok32pm9gn6bcxv1HZEptspOune5_LFfxaOxzg6VfjWPWUk4mwVj91HB1yRPvIB2Bn9p4syfjCiVr_N6FzkFVdkIfUzYa6wn_v-lR5bsD8Gk28CbR3eHGZ8iQfuaAHoOd1U9ly1tq3duAsq0DijBhNLEN-JB_lkbw3wDVj0O6I8VXAzOWUAIxIaM6Va2DXdfN06a0HtsO4PkGuSc3VzwuNOcLrYLC2khXY3E41XdcPWEeTyqlWJ79SBa.m3u8?u=5834683481
+#EXTINF:-1 tvg-id="TVB.News.hk" tvg-name="TVB News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-news-channel-hk.png" group-title="政治经济" source="Yang1989" x-origin-name="無綫新聞台「Relay」",TVB News
+https://iptv.yang-1989.xyz/hk/uftgkt.m3u8
+#EXTINF:-1 tvg-id="TVB.News.hk" tvg-name="TVB News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-news-channel-hk.png" group-title="政治经济" source="QD" x-origin-name="无线新闻台",TVB News
+http://cdn5.163189.xyz/163189/wxxw
+#EXTINF:-1 tvg-id="TVB.News.hk" tvg-name="TVB News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-news-channel-hk.png" group-title="政治经济" source="QD" x-origin-name="无线新闻台",TVB News
+http://cdn5.163189.xyz/163189/wxxwt
 #EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="Gary_s_club",Phoenix InfoNews
 https://tgbot-sub.sharewithyou.dpdns.org/live/NSwSGmbUqYEKwMN9qpCaj4ndxnx2cD7lP6igOS-stZXBY-afVcvyKKGG1W_ZxaYEAN-e91pHM3TgaZbeKmgc8uc3JCL2BjqSw8tyAcy5-bvGPD1c0CZJHP-t4UexyaPlpKy_tjLYy3e83O47XbX6vO8E7RcEm9pHFTbgHOMKqkc5KnSF5Y5NDw64Q82mW64yqJ5wLJqQg0fBLVHTeiBCCrmG1uGuNFhdcxoyo7cw7EoRIjTcV5rPMp9khc0YweO8p7Oty3EXHfviwk6eBRSkmON_UwqApGlb2y2qtYuTMiDWl5SQt3EO5Q.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="凤凰资讯" x-quality="720P",Phoenix InfoNews
-http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
-#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="凤凰资讯" x-quality="720P",Phoenix InfoNews
-http://php.17186.eu.org/phtv/fhzx.m3u8
-#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="凤凰资讯",Phoenix InfoNews
-http://125.210.152.18:9090/live/FHZX_1200.m3u8
-#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="Phoenix InfoNews Channel",Phoenix InfoNews
-https://op-group1-swiftservehd-1.dens.tv/s/s23/index.m3u8
+#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="Yang1989" x-origin-name="鳳凰衛視·資訊「72小时回看」",Phoenix InfoNews
+https://iptv.yang-1989.xyz/hk/ppdehr.m3u8
+#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="QD" x-origin-name="凤凰资讯",Phoenix InfoNews
+http://cdn5.163189.xyz/163189/fhzx
 #EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="Gary_s_club",Phoenix Chinese Channel
 https://tgbot-sub.sharewithyou.dpdns.org/live/WE1lxpWf2qPWS32z-Ii6k2c0RxSRKHQU7qIWEIO-_Qk1LGhVHLmuzxE2Vl-RalCtMBGzEGqaS1Z6D-kSkXQd1AT7mGnb8M2DKS58ftVN9qhSd0lBlbANts8FwdhdYZcudyPEcdV1bajOrTjX3C4VW_HHQC4Gcx7D7TztHRJKmS6hnVfPfid6I3MureYvpwKj910loroCh4n8F3ixntjbkSroMXnC5DHCxTX8LUwH4UwupX0H50JLVslE7aSgwyLi4e9BUhHElbYgfJLSXStGAuk07fENjTox112xCRjVr0FqM0-L_U8fsA.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="凤凰中文" x-quality="720P",Phoenix Chinese Channel
-http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
-#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="凤凰中文" x-quality="720P",Phoenix Chinese Channel
-http://223.110.245.139/PLTV/3/224/3221226922/index.m3u8
-#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="凤凰中文" x-quality="720P",Phoenix Chinese Channel
-http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
-#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="凤凰中文",Phoenix Chinese Channel
-http://125.210.152.18:9090/live/FHZW_1200.m3u8
+#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="Yang1989" x-origin-name="鳳凰衛視·中文「72小时回看」",Phoenix Chinese Channel
+https://iptv.yang-1989.xyz/hk/t4yuxh.m3u8
+#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="QD" x-origin-name="凤凰中文",Phoenix Chinese Channel
+http://cdn5.163189.xyz/163189/fhzw
 #EXTINF:-1 tvg-id="TVBSAsia.tw" tvg-name="TVBS Asia" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvbs-asia-hk.png" group-title="政治经济" source="Gary_s_club",TVBS Asia
 https://tgbot-sub.sharewithyou.dpdns.org/live/hpA4xbl76K1ivFHiFvMvXwWBdBUZ68Z8rcdT4-m_6MjdfaARieW1Mzqvl8cZn1flhyzqfiSdILq6V9rJf4ZhFKr9jmNAXukN4oWFWsCUQ9wtK07uCnp_cfsDqcf_biN3oa99PCB4wlijICZyDvjPALl7qzgKWrHNxeea6ubPHYwKsIz13iIAdmqS6ffoP6oe4jNnv1c1JljgaENug3sHdaz5UnRkeQz7UGVmAlREoj9DfRmIC_hkqVRehKJObMIOEbPQghc0Jo3MXWWJBHauIa7kZ0dXH0i307MPfN_5QDSOLvPdL_8NTQ.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="TVBSAsia.tw" tvg-name="TVBS Asia" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvbs-asia-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="TVBS Asia" x-quality="1080P",TVBS Asia
-http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTINF:-1 tvg-id="Kan11.il" tvg-name="Kan 11" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png" group-title="政治经济" source="IPTVorg" x-origin-name="Kan 11" x-quality="1080P",Kan 11
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AlArabiyaEnglish.sa" tvg-name="Al Arabiya English" tvg-logo="https://shahid.mbc.net/mediaObject/7cfc0baf-1201-477f-b722-d3099fafe17f?height=230&width=512&croppingPoint=&version=1&type=png" group-title="政治经济" source="IPTVorg" x-origin-name="Al Arabiya English" x-quality="1080P",Al Arabiya English
@@ -259,14 +255,8 @@ https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/manifest.mpd
 https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-int.png?raw=true" group-title="政治经济" source="Gary_s_club",CGTN
 https://tgbot-sub.sharewithyou.dpdns.org/live/7NuQGCphABV6dOx4btqZqunpeYS_l2iZaTOVuCBuBdTLtLJg5z-3rtre0G1VW5aN_6Th_WAx1_hBcq6ub-aEIoUW__7crWcvZWgicn2R0c-5vLXluchswdjv3lKjbd-PVJjipOsNLcM2V1UcQpC1FPhNk42ySIvkXcCyttob_WfcwUgXkEtnbx1WeXdJwo9wbIJQJQP2eoDj5Gp-SlR2VkIImqgTS33wAiwKKaARr33LlOJzvl66Be1W7ZxwWVksvsg4gJo18YJ7ontTzJeDEv_v1XRIgEQCWtxaPudEqC0ZKlzUzkvT8I8.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-int.png?raw=true" group-title="政治经济" source="IPTVorg" x-origin-name="CGTN" x-quality="1080P",CGTN
-https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
-#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-int.png?raw=true" group-title="政治经济" source="IPTVorg" x-origin-name="CGTN" x-quality="1080P",CGTN
-https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
-#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-int.png?raw=true" group-title="政治经济" source="IPTVorg" x-origin-name="CGTN" x-quality="1080P",CGTN
-https://english-livebkali.cgtn.com/live/encgtn.m3u8
-#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-int.png?raw=true" group-title="政治经济" source="IPTVorg" x-origin-name="CGTN" x-quality="720P",CGTN
-https://0472.org/hls/cgtn.m3u8
+#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-int.png?raw=true" group-title="政治经济" source="Yang1989" x-origin-name="CGTN 英语「Relay」",CGTN
+https://iptv.yang-1989.xyz/cn/spv6x5.m3u8
 #EXTINF:-1 tvg-id="i24NEWSEnglishWorld.il" tvg-name="i24NEWS English World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" group-title="政治经济" source="IPTVorg" x-origin-name="i24NEWS English World" x-quality="1080P",i24NEWS English World
 https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8
 #EXTINF:-1 tvg-id="i24NEWSEnglishWorld.il" tvg-name="i24NEWS English World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" group-title="政治经济" source="IPTVorg" x-origin-name="i24NEWS English World" x-quality="1080P",i24NEWS English World
@@ -391,10 +381,20 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/PhVrWs6pFiwYDTjeJQV-Th39xSQ4EWa613
 https://tgbot-sub.sharewithyou.dpdns.org/live/ud2gH6ckq7gRsE4-5eQUQ0qGU94v75r9QQdO6sRWqNFk6tYof9Bv3xe9vKFzXKRfWVVPSaJMLzdZotyiuiy_8ojU7psN1aUMgYrLgchQt72T6jqfGAGbPl_kJCY-Zh4mP-TPsM77zTHDR1RrGDRJ0YCaCBUitX46yy-5TtAmnN9rNuagRZgWSklMfIki4IU25qDEPxlC2NpKOtKtsYXYsJujWb4AlJdZ__TUK_iLflt3p1TvFKes1gH5FJHVx8N_9qwGFpkfrTy8bk9pdCtx19RG_QQU-OwVMmo2wAhB9DfZFxIaR4xiNWT6lQCi.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="Now.NEWS.hk" tvg-name="Now 新闻台" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/now-news-hk.png" group-title="政治经济" source="Gary_s_club",Now 新闻台
 https://tgbot-sub.sharewithyou.dpdns.org/live/mTVBG1Plq0dgSTr3jgtvgfaXFyBSzgeukq-6lWpjjNxVEzkLAlog-Da5jxK8lS_4j5quBzYjqa5xxvH2bPLkTHZwd_-GR3Rz8E_TKj5u4eX6djwrhISgqFu0JQbn2wfVK3mOXWLzx0jQYi6mdLA4NYu2A_rUk5VnDYn6Fs-wLt5MZx5ph1uTb5QSnOECAsvGp4K9TRA0KbDQ0H4i6kEdRdFaRiZe4zbrCsJcA6_aTWSCTxn2dTEJ2wLTiyKLA6GVDIilxHBGamHGgxplswXKjWLkT_Vtjsf2CzzrFaR2jBikZftaMs0U.m3u8?u=5834683481
+#EXTINF:-1 tvg-id="Now.NEWS.hk" tvg-name="Now 新闻台" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/now-news-hk.png" group-title="政治经济" source="Yang1989" x-origin-name="Now新聞台「Relay」",Now 新闻台
+https://iptv.yang-1989.xyz/hk/n5hb7n.m3u8
+#EXTINF:-1 tvg-id="Now.NEWS.hk" tvg-name="Now 新闻台" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/now-news-hk.png" group-title="政治经济" source="QD" x-origin-name="NOW新闻台",Now 新闻台
+http://cdn5.163189.xyz/163189/now
 #EXTINF:-1 tvg-id="Now.Direct.hk" tvg-name="Now 直播台" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/now-direct-hk.png" group-title="政治经济" source="Gary_s_club",Now 直播台
 https://tgbot-sub.sharewithyou.dpdns.org/live/Ve3x6rKtE4c01NBmcMDlU_MKfxX8HaW3dNsdZBcNtOb02QkzCmOGU4MAQjQB3BWPfgfxbelq76oO4mcDcUhP38wJnZIWaZ8BwgG7Z5Rdk6c0x8VDaTv5pliifhCo4ldFIxuyDdDgO4h33XN0vMF_fH46cWE7COGiQzVZqqXOWXkl2sW6Yw4vqNI8K1hvla4K3-Yxkpy4irQ3yWZpTefJ8b7aj468MNLFPoDqjKgtnQSgPGzHVY5tdy5C2ZrtBHO3_GlvuVqZuBjVO9MufWvipZ26zQdlpsSuns6qTy7XXMARrpX-J0WrjEA.m3u8?u=5834683481
+#EXTINF:-1 tvg-id="Now.Direct.hk" tvg-name="Now 直播台" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/now-direct-hk.png" group-title="政治经济" source="Yang1989" x-origin-name="Now直播台「Relay」",Now 直播台
+https://iptv.yang-1989.xyz/hk/pu6ez8.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="HOY 资讯台" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/i-cable-news-channel-hk.png" group-title="政治经济" source="Gary_s_club",HOY 资讯台
 https://tgbot-sub.sharewithyou.dpdns.org/live/sI7WJ7e7EUaECMKWEDJAIOM0Eh0cA9gfPPul5HAkH6mQ1WCDKQ7RGoAT-hDhR145Ni3AbYndCM4xZRmQnaxjhteF-8Tbgmgk2mbcS_iaOOdDiEeuLQsj1cImUx7lDiLnUlhBCh6r1yKqA_xr9lvwz60OPu37QRRFM7E-YEDhEwPEFeZWRa3WKdqPUggKOrTcHSspzJahscZljIUxkZHLrcZ4fuTjNhj443S7RTthbgN3Y48cQgsy4TxlmP6oHggC4uh4Rpq7m6smReBo4JTIwiA-8SJfJNa1JLkairz5r8gaUbvdOaRq6HQ.m3u8?u=5834683481
+#EXTINF:-1 tvg-id="" tvg-name="HOY 资讯台" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/i-cable-news-channel-hk.png" group-title="政治经济" source="Yang1989" x-origin-name="HOY 資訊台「官方」",HOY 资讯台
+https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HOY 资讯台" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/i-cable-news-channel-hk.png" group-title="政治经济" source="QD" x-origin-name="HOY资讯台",HOY 资讯台
+http://cdn5.163189.xyz/163189/hoy78
 #EXTINF:-1 tvg-id="Cable.Pulse.24.(CP24).HD.ca2" tvg-name="CP24 CA" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/cp24-ca.png?raw=true" group-title="政治经济" source="Gary_s_club",CP24 CA
 https://tgbot-sub.sharewithyou.dpdns.org/live/-lzPcQTfbjrpEPkmD1Kl3wIpr6HexJh_UjwQMVYi9nloDPAUsZeIFIdUyheqtJseD-RShhwuytVF73vwaiU7t2JRfjyy1Q_Q4-2-2I163JSOczGxG1LY_mswRauDvR-tiCvA9-X64Yof7Zcezulu-x8I-bZXUmvA1hdFisXn_c6hsrpNhgcUgO_EUXc0YBL6E8oqutGZBe22vb33Pl_bN9fEKD_NdhYJUy03dkzEFoRtsfUhTX4sII_7Ud9224e6_Pi8EbfH6EFD69boTIvS34hszAlEDUnM5xDbdqPS0W1AhIk7ZH-ptgAVimOJX7FZDxYRDLPXa7k.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="CTV.News.Channel.ca2" tvg-name="CTV News Channel CA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ctv-news-ca.png" group-title="政治经济" source="Gary_s_club",CTV News Channel CA
@@ -1119,14 +1119,8 @@ https://jmp2.uk/plu-5dae0b4841a7d0000938ddbd.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-name="CGTN Documentary" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-documentary-int.png?raw=true" group-title="自然人文" source="Gary_s_club",CGTN Documentary
 https://tgbot-sub.sharewithyou.dpdns.org/live/84ijFSxG1xLEck3wIzafvxJ3EXXioYj8OCYNjTCrzVHiUgDhAGjZllaopqIVL_mCod1OdYTpFFdzySNUnFVEZSkVhYlYr7qNAzih477mxnBrBGs0mmzHJZQsSa2hsQhUySfU5IndC6VK-gaJz1l1IQ_a8h-zdKjOCdeVcTKZSU3T9tTCSEVpskEgOQdVW8Ylx5kJQu7K8-SihKvAElpFlIAaWSNFdI2N62ImqSZOvlVSQcI2n8OyNuIoSxc02XxvI9eM90_ithVJ-v7H2pMQ4fbIxuOZzwNDQQPUtolZ.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-name="CGTN Documentary" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-documentary-int.png?raw=true" group-title="自然人文" source="IPTVorg" x-origin-name="CGTN Documentary" x-quality="1080P",CGTN Documentary
-https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
-#EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-name="CGTN Documentary" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-documentary-int.png?raw=true" group-title="自然人文" source="IPTVorg" x-origin-name="CGTN Documentary" x-quality="1080P",CGTN Documentary
-https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
-#EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-name="CGTN Documentary" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-documentary-int.png?raw=true" group-title="自然人文" source="IPTVorg" x-origin-name="CGTN Documentary" x-quality="1080P",CGTN Documentary
-https://english-livebkali.cgtn.com/live/doccgtn.m3u8
-#EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-name="CGTN Documentary" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-documentary-int.png?raw=true" group-title="自然人文" source="IPTVorg" x-origin-name="CGTN Documentary",CGTN Documentary
-https://dash3.antik.sk/live/test_cgtn_doc/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-name="CGTN Documentary" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-documentary-int.png?raw=true" group-title="自然人文" source="Yang1989" x-origin-name="CGTN 纪录「Relay」",CGTN Documentary
+https://iptv.yang-1989.xyz/cn/tr65w4.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/love-nature-ca.png" group-title="自然人文" source="Gary_s_club",Love Nature
 https://tgbot-sub.sharewithyou.dpdns.org/live/ljGzXjmbQT9Ij6Ous-WNR6WPeS3BFhhLap7OQ8TZ9rPQMLQS1kJcfGGCOf_A8-mCLcZiUQdSDE5XIwRiflsI_GcjH8-RTE5NRj_elti3w3LGJ41si5z3DZS-xdgvmsBBWYdPiyXdnNL162SmEO7msxYr3u9kyY_3VDyZa4N__Rqyrf_e0XoZGJ0KioMGbKlWD8t0f7GVcjPPKnxQ4uxNnLtTOu7E9g7bJ_cu8DC3KubJDi8AoTl5UhlKhgy5RTcuCVVzG_n5mEVXQ66SHyDmGuAL4rQrd-BXd3vQHnKgxZAmfBjNEBi27qPsLzC2LDH6dA.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/love-nature-ca.png" group-title="自然人文" source="Pluto_TV" x-origin-name="Love Nature",Love Nature
@@ -1163,10 +1157,10 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/v28Qb0C-lF93VANutGWkpUCSpNwWPpnsju
 https://tgbot-sub.sharewithyou.dpdns.org/live/kxjnq_E619HUl37mu6wfpZ_H1OqocFYSPYfx7d54N0xz3eR8N3V9O-TH5VuQLnmxOAfwfRaEeAG36S5eaOh4DjU9gNdzCPwqjBI3GHaDSaRCx8UMYDibkwo3WajKf4fzJZE9muzrhOnKGTlrxAwgFBMh1vQ18tBT4gkjJZ0OIdYK87nDaTqclIcaXZxfgam9OoiEtUV-L1roHOU7TXI8iiUbu2Qf-8iRYzhpuFuJK_SNC8KcDUuEdzUHAMfwlp-tInHMXlb7-HYC-LnzmTC11RfEIBfT_lXomEW7UBZLeeHYa9uXCWI.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK TV 31" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/rthk-tv-31-hk.png" group-title="自然人文" source="Gary_s_club",RTHK TV 31
 https://tgbot-sub.sharewithyou.dpdns.org/live/rjpNMR0t-XMlLiJ6Q1hgx163nnwWngaP3z6fFNSnsCkJnfbtIbbGpI971gM30-GQf8eyk8TgYNljdQ-BtVtlfkJhUBg8mw5kpqOLbg5RLooq34ETtNjyTykzvgZdpg_bVU5LMREFw19emZ-UAah8cFGSaBXX5yLZe6sBkIM-luj_LHwt7f47fDEdRsZHysNws5OY06VirqEzkL7Q17VvZvaUCcN-FuVdMts0UYI0NBY5JaVIPlwPvDvtZPpXLA66eIQQWQXVAQq_EzkQ3B6AXybEdGfkBkDfUDLF1XpbQlY8aA.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK TV 31" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/rthk-tv-31-hk.png" group-title="自然人文" source="IPTVorg" x-origin-name="RTHK TV 31 (港台電視31)" x-quality="1080P",RTHK TV 31
+#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK TV 31" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/rthk-tv-31-hk.png" group-title="自然人文" source="Yang1989" x-origin-name="RTHK 31「官方」",RTHK TV 31
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
-#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK TV 31" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/rthk-tv-31-hk.png" group-title="自然人文" source="IPTVorg" x-origin-name="RTHK TV 31 (港台電視31)",RTHK TV 31
-https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK TV 31" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/rthk-tv-31-hk.png" group-title="自然人文" source="QD" x-origin-name="RTHK31",RTHK TV 31
+http://cdn5.163189.xyz/163189/rthk31
 #EXTINF:-1 tvg-id="TVO.ca2" tvg-name="TVO" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tvo-ca.png?raw=true" group-title="自然人文" source="Gary_s_club",TVO
 https://tgbot-sub.sharewithyou.dpdns.org/live/PUhJ6L4VIynX2DsnUILNv0ezsFGHPYhwHYcKHyPr_Ub_MV8T-RM--X-I9tEs7c0P0KRMdizsvIHmBhtwG33rJSlALV2R8J7DmwiZ3EIWLkLB08usR6gTV920XV0iHc-SHpMu7jGSC1x3JFL4GiX6oDdnc8LAkYWP2kQdWHvtIjVOkGxiTqdZdwvNuQiDHrujlegPVaAYoao8zKHy_OAKHDqs4DrGSrFfZvRicGf1zP37WETwA8AjYOKPV64qHFUxTSx8yVjMJhRDWZszBzJlXWbe3HelP7A06VXYvxLOUCJv5g4.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="KnowledgeNetwork.ca" tvg-name="Knowledge Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/knowledge-network-ca.png" group-title="自然人文" source="Gary_s_club",Knowledge Network
@@ -1669,8 +1663,10 @@ https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3
 https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="RTHK TV 32" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/rthk-tv-32-hk.png" group-title="文化艺术" source="Gary_s_club",RTHK TV 32
 https://tgbot-sub.sharewithyou.dpdns.org/live/41ynwksDteD8XWZQTXVpmilA0di_pI9vuQ5hFVTDSlIRCamBhHroMWdePIef6kchBE1r13xFTmKNVV6PSWfgQDuZ7pNfJ8CbyNnTiRfjpOO5NOOmGzR6B7ENkHHCSce3K-Zj1ckeEg6q-Dh7lm51CK-0RpVwV130E9nbSRKGETGACU1aPTuVFea8h6nzZy5RzXWM76k2pIMNRmtEkZAfTidxZk1_WgmWuW6FOCnALPRyny3N-dg20ggIcbl6qtafNQL5dzOEV9N4s0CNNQjo4tXnpn_9gKcHYy_w6WQL8ROJKQ.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="RTHK TV 32" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/rthk-tv-32-hk.png" group-title="文化艺术" source="IPTVorg" x-origin-name="RTHK TV 32 (港台電視32)" x-quality="1080P",RTHK TV 32
+#EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="RTHK TV 32" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/rthk-tv-32-hk.png" group-title="文化艺术" source="Yang1989" x-origin-name="RTHK 32「官方」",RTHK TV 32
 https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="RTHK TV 32" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/rthk-tv-32-hk.png" group-title="文化艺术" source="QD" x-origin-name="RTHK32",RTHK TV 32
+http://cdn5.163189.xyz/163189/rthk32
 #EXTINF:-1 tvg-id="The.Africa.Channel.us2" tvg-name="The Africa Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/africa-channel-us.png" group-title="文化艺术" source="Gary_s_club",The Africa Channel
 https://tgbot-sub.sharewithyou.dpdns.org/live/sF_tfiXg3DoLXfvLgcduf_ilmA8ZwWmLn3RfVwk8XT9lBn2mZrTzrI36HIBdCuRewVUBsTp3Lp6ZRx_AtGzKTe7_2imwMb2x8LuKlbT32eEc3B2zhp0JEScAwQgDOC8ZsdF7R0WWOHmpV4JuMCRXjzYbURKGFZx5fmq5rCpXuUc3Xcoh_D9YXnfe1aJ-mDtZEfR8KPjz6-YHf-IUaKg5NhKMJBS9-S1vljDSkKUbPyV0281S09kQspQbawA6PvGECtoBPuR-9YMEI4kknH7eFXSbQkHLGjQ5O7dSBXOTNGj-jHoizIcPESvt1kiJpLYhwJ8.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="368356" tvg-name="Global Trekker" tvg-logo="https://epg.pw/media/images/epg/2024/06/12/20240612110626388144_49.png" group-title="文化艺术" source="Gary_s_club",Global Trekker
@@ -2057,22 +2053,42 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/f6mcFm84F6oVp5e5wRz332AMX4VCMbLFlU
 https://tgbot-sub.sharewithyou.dpdns.org/live/rFr_dyISbqnoyAPVWcLj8Qo9kYc6MEvMFqoAxWcZSfS5f-zcOy0e6co8PO3mXqOOZGPUkbS342tXdHeYgttaZY2ONp-DgTDPE5Jw6tzYcEamsZoigQRHoo4G30sQY2-ig9wVigkD9HP49dy-nHtYz26mGbQb0sMTM70zvws-M5v4t7Q1XKCCcClfm97xIxk_hSf4WnO-8K0k36-l8nVki3YaLgrjZc9KYApRqYAW6CUzoLDkYTuxPLtM57sTUEjiNmYdhTsSEke7HI2OyDJ__HC1cUHQ7lme4AAsZrInkahU9Q.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="ViuTV.hk" tvg-name="ViuTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/viu-tv-hk.png" group-title="影视剧集" source="Gary_s_club",ViuTV
 https://tgbot-sub.sharewithyou.dpdns.org/live/L2w1dvANc5q7X4h8XtZ4hKw9ruNxL8cmFm469_Wa0yhAzz-KrWXuFgvY8EPxKMSnsFrSyhydm5vPDQQP9i8y8fHHeYzwwEAntVnzLG6cWTigxKYl6L_qpYeUo5inYJm9BQEVktlULYrSpaaIRMB6W9M75-IoRtbM7LDPtjVN0lQothvqrSWU8QkJ7rUteueOvNm3Gu5QLHudlyfEJhaJFyWc5RVm-XFIw2UB2nb6wex9JUd4UssgJdjBJRbjnwUPwlDxRW2Aar_m0jZa3ri55y83Rny5PTmgknKsaNdz9nSEXnhk.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="ViuTV.hk" tvg-name="ViuTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/viu-tv-hk.png" group-title="影视剧集" source="IPTVorg" x-origin-name="ViuTV",ViuTV
-http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+#EXTINF:-1 tvg-id="ViuTV.hk" tvg-name="ViuTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/viu-tv-hk.png" group-title="影视剧集" source="Yang1989" x-origin-name="ViuTV「Relay」",ViuTV
+https://iptv.yang-1989.xyz/hk/3x8dcn.m3u8
+#EXTINF:-1 tvg-id="ViuTV.hk" tvg-name="ViuTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/viu-tv-hk.png" group-title="影视剧集" source="QD" x-origin-name="ViuTV",ViuTV
+http://cdn5.163189.xyz/163189/viu
 #EXTINF:-1 tvg-id="Jade.hk" tvg-name="TVB Jade" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-jade-hk.png" group-title="影视剧集" source="Gary_s_club",TVB Jade
 https://tgbot-sub.sharewithyou.dpdns.org/live/A1pnV-FPhyb2Nt0aUt5RCE4WpM5Kq8C1o8iGW0gam3Xf8ww7FnKuuFma0mJ08hZJnn7miSvJ_ugPRvrV_ofo8a2e34eGvFiifjF92PX47jgIX3i_9fsYYnEXG-g35fjiczq2gat6p2PB9LG8fhC7pEWo6Oph0aOg0pnsUX0P7rvtyyG0b9ekhKnjcAEzXr1zOTYBpMIgCCnW8Jx7hYM8S8XPtKLkRUNlf0bjj4gE9UwsfyhPK4Gm0YZQ3IHLdKNRPUZSOPxYXeMOAW9Rb20s4OcEKn2LUVnBdpTUc6CF-qcCzkc.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="Jade.hk" tvg-name="TVB Jade" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-jade-hk.png" group-title="影视剧集" source="IPTVorg" x-origin-name="Jade" x-quality="1080P",TVB Jade
-http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
+#EXTINF:-1 tvg-id="Jade.hk" tvg-name="TVB Jade" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-jade-hk.png" group-title="影视剧集" source="Yang1989" x-origin-name="翡翠台「Relay」",TVB Jade
+https://iptv.yang-1989.xyz/hk/2ggkns.m3u8
+#EXTINF:-1 tvg-id="Jade.hk" tvg-name="TVB Jade" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-jade-hk.png" group-title="影视剧集" source="QD" x-origin-name="翡翠台4K(字幕)" x-quality="4K",TVB Jade
+http://cdn5.163189.xyz/163189/fct4k
+#EXTINF:-1 tvg-id="Jade.hk" tvg-name="TVB Jade" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-jade-hk.png" group-title="影视剧集" source="QD" x-origin-name="翡翠台",TVB Jade
+http://cdn5.163189.xyz/163189/fct
+#EXTINF:-1 tvg-id="Jade.hk" tvg-name="TVB Jade" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-jade-hk.png" group-title="影视剧集" source="QD" x-origin-name="翡翠台(字幕)",TVB Jade
+http://cdn5.163189.xyz/163189/fct2
+#EXTINF:-1 tvg-id="Jade.hk" tvg-name="TVB Jade" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-jade-hk.png" group-title="影视剧集" source="QD" x-origin-name="翡翠台(WebVTT字幕)",TVB Jade
+http://cdn5.163189.xyz/163189/fctvtt
 #EXTINF:-1 tvg-id="Pearl.hk" tvg-name="TVB Pearl" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-pearl-hk.png" group-title="影视剧集" source="Gary_s_club",TVB Pearl
 https://tgbot-sub.sharewithyou.dpdns.org/live/AlvSf0CgDRXLMbaECHM5FtBzXmgzTDAjD_IEnuGUkgb7hVCzXTR00_fokBqLzd7BzUghU2c21Je2AG8dl-rX2dCR0sUqhBQppiSx-VomszCYA13FzMSMFvulqVfT7utQjwCgQOWld6OT_M93A_IoP4DkEhpTBS5lb6cZiGb3esdbToEs0qxlZPCi-p329lNeRykRARNWPRKMYYpjEN8DgseMZIMSZCyt8dmuAfzImli6xyK6cK-IHohA50q-sIhotnwU0jbiR_-xky5x33cBIFa9HTbFttm1woRUvMMcBcfnmn7w.m3u8?u=5834683481
+#EXTINF:-1 tvg-id="Pearl.hk" tvg-name="TVB Pearl" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-pearl-hk.png" group-title="影视剧集" source="Yang1989" x-origin-name="明珠台「Relay」",TVB Pearl
+https://iptv.yang-1989.xyz/hk/53pdbs.m3u8
+#EXTINF:-1 tvg-id="Pearl.hk" tvg-name="TVB Pearl" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-pearl-hk.png" group-title="影视剧集" source="QD" x-origin-name="明珠台(字幕)",TVB Pearl
+http://cdn5.163189.xyz/163189/mzt
+#EXTINF:-1 tvg-id="Pearl.hk" tvg-name="TVB Pearl" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-pearl-hk.png" group-title="影视剧集" source="QD" x-origin-name="明珠台(WebVTT字幕)",TVB Pearl
+http://cdn5.163189.xyz/163189/mztvtt
 #EXTINF:-1 tvg-id="368344" tvg-name="TVB Drama" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-jade-hk.png" group-title="影视剧集" source="Gary_s_club",TVB Drama
 https://tgbot-sub.sharewithyou.dpdns.org/live/2vi3vqJST5zljhYlM6IFhNlijCI0gwE7L5dxpr6CxkgdN3UHLVrd8lT_oKW_B_BKvC8g1DthRnlIfzI0rScbLGSRM7ek1EpGfRIAau5ncVriTpm-ajnCAfU4e1aEs8MMzcwAHI5ABCZ_Qeen7Q1WEmF7ViUinV-Zsp0sdMgfwQUDlMAFKPBMW_dDKBUrr_Mx7p4LNTt-BljU8u3YqxsEaIFWFf-1Wh9ieXs1wJNVY3B4Nz2KODZsoC5SEsFlJsnJu5luCnGfjwzQaVqlP2A7PoZkNqzIfT0INCo1h9f7OXMcgg.m3u8?u=5834683481
+#EXTINF:-1 tvg-id="368344" tvg-name="TVB Drama" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-jade-hk.png" group-title="影视剧集" source="QD" x-origin-name="翡翠剧集台",TVB Drama
+http://cdn5.163189.xyz/163189/tvbd
 #EXTINF:-1 tvg-id="TVB.Classic.HD.my" tvg-name="TVB Classic" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-jade-hk.png" group-title="影视剧集" source="Gary_s_club",TVB Classic
 https://tgbot-sub.sharewithyou.dpdns.org/live/qeGxK4P9kFFzRuHmVH-xy-7ScrDuEkmXdPAc4ZEQdeFZAAE9dSdLeo36kj_cd_LhphtPDF1NXbfYzUPZZ5xqursDxJcfhHU-RxxVQK77uIp3m0aRc-DzzL0nWn4dI214ZZ1hc7U6K5mjs44qEjguTn06eFu9tFdnMJwX8YP9Lj_KFbo8OcNTT22aYSIb2pku0bdYpoE-NnDyarFLjN-3v3zBMwyUY8y2RCpfwRp_XHe5AGVjM2JITBZc1YaluzD_HThQrehJWw9rcgvSvKQbJnRM5poGG8-9VjTPivGnuewDk9PRX_N60kSGWfLU.m3u8?u=5834683481
+#EXTINF:-1 tvg-id="TVB.Classic.HD.my" tvg-name="TVB Classic" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-jade-hk.png" group-title="影视剧集" source="QD" x-origin-name="千禧经典台",TVB Classic
+http://cdn5.163189.xyz/163189/tvbc
 #EXTINF:-1 tvg-id="CelestialMovies.hk" tvg-name="Celestial Movies" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/celestial-movies-hk.png" group-title="影视剧集" source="Gary_s_club",Celestial Movies
 https://tgbot-sub.sharewithyou.dpdns.org/live/A59Af2FCbjgguEu9Jz0j65wSS3qweVxQavcqqmGY5NygdJ7Xdj0ZilxY8m-JyC7x3y6Q7xR3VUhBHB4R_3fdTXHgHxKK6f5QE4P-x5o_7T2QoWlE5gPMEtBk83gCHpWxis3EK8uUG-C8jKyaMq6R5nra4A4ZcSEhAfBVpM3XASikcgVx61r5FPdn7misaNEkWRQdy37m7oKDgneSsvZj6XQjV58LT75ObuZpqH2avzYAOUOLEPalxaD5LSClfWi3Ky-zWFGiejFMotrAwPsgcgQoBS9wCj5GdJQhPJJpT_HCLPyuZyoh4dS2DQsR8lVl94cRnQ.m3u8?u=5834683481
-#EXTINF:-1 tvg-id="CelestialMovies.hk" tvg-name="Celestial Movies" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/celestial-movies-hk.png" group-title="影视剧集" source="IPTVorg" x-origin-name="Celestial Movies",Celestial Movies
-http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
+#EXTINF:-1 tvg-id="CelestialMovies.hk" tvg-name="Celestial Movies" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/celestial-movies-hk.png" group-title="影视剧集" source="QD" x-origin-name="天映频道",Celestial Movies
+http://cdn5.163189.xyz/163189/typd2
 #EXTINF:-1 tvg-id="SHOWCASE.my" tvg-name="Astro Showcase" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/malaysia/astro-showcase-my.png" group-title="影视剧集" source="Gary_s_club",Astro Showcase
 https://tgbot-sub.sharewithyou.dpdns.org/live/rdz4yJn5GaeDB8PLvHNYxINSrcZdlxix00L3FMkY-3L7mw8neE9LQaQmNSeIkSaApu7sxTqemDuQwd4_4oQQFyUJGT3tgrpwTYmuYHQhmy0XkGlqtfFa6bB9LjA47mIS8Sv6V4Ue4BHXVGPd9MR45woEbTbPJxq23-uhnyrJWmv_Vb9RW1cR7HHARMh7wX1gyf6YLVu_3w2g1a5CdX-5wVRe7MRcHjo2sxYUB02iMXpu4EO2348blQMhksyDz9CfJvl0q-u02A8Zv00mH3YSnGbPIIKeqJHB5vEnFrjvibOsW3Nmj4kM.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="Ch.8.(HD).sg" tvg-name="Mediacorp Channel 8" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/singapore/channel-8-sg.png" group-title="影视剧集" source="Gary_s_club",Mediacorp Channel 8
