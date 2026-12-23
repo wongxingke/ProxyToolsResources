@@ -65,10 +65,14 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.
 https://tgbot-sub.sharewithyou.dpdns.org/live/8TayArHEuZwUOT9r-EsMCzY6j0lu3i7-09KxID9sLLxGkYuDJ_RMGND29FtAkg2U0Q-d38UFU0rciMlvrYgqKVaDe1GaqGkWerpF_06Zdahh5xlz2bGi1EUNYUdUf_6BjMcd1XawT-0H5rempHoku4oi0oZJ_iGmstJTFUfYAHr0jRnEDYGDelI3aMywHqCuI38VG7XJ8SgqpZ9J4xmucGh-wyENZDFuG8wORZY8_u3oHmdugaT22ELAuFJKxDD6BL7mG-nW475-o7o5cf1qCLlkzOmq7jvFfBCetNv3tK8PiH4GmTkFCBUUo-DyrmQrZhad.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="FoxNewsChannel.us" tvg-name="Fox News Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-news-us.png" group-title="政治经济" source="IPTVorg" x-origin-name="Fox News Channel" x-quality="1080P",Fox News Channel
 https://tvsen6.aynaott.com/foxnews/index.m3u8
+#EXTINF:-1 tvg-id="FoxNewsChannel.us" tvg-name="Fox News Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-news-us.png" group-title="政治经济" source="IPTVorg" x-origin-name="Fox News Channel",Fox News Channel
+https://p14.usnlive.com/stream/foxnews.m3u8
 #EXTINF:-1 tvg-id="FoxBusinessNetwork.us" tvg-name="Fox Business" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-business-us.png" group-title="政治经济" source="Gary_s_club",Fox Business
 https://tgbot-sub.sharewithyou.dpdns.org/live/vFQlR5_NrCDnbFxJ7gqmWWqVxCrN1oXWiYgX-eRkKf8Z43o-8X4waSXGb3JE2DwxmLxzco4zw1e6aGTlq806rdshOY3zI0xpdtA0wJqn-0fzerbZy_gZYaeebpuV-Q7IArkfHLfj3Sa3nutxuc6yKfw-SJLUxUv5uFHf_ZmkncZA_7Elm1A3DXrqXpPv0YRpMGVViAU-hRXUFpe2gBabJYutyo7CBneZxbQ0Ia8XDyNs9nZ8RamSB1nXyTR9Qc3afv244Kl_wBc-VnqnN9OrO1eeKN2wqRO7NdZyw01X_XA0lUQn_-wDZcpVqEfuH7E.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="FoxBusinessNetwork.us" tvg-name="Fox Business" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-business-us.png" group-title="政治经济" source="IPTVorg" x-origin-name="Fox Business Network",Fox Business
 https://tvsen6.aynaott.com/foxbusiness/index.m3u8
+#EXTINF:-1 tvg-id="FoxBusinessNetwork.us" tvg-name="Fox Business" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-business-us.png" group-title="政治经济" source="IPTVorg" x-origin-name="Fox Business Network",Fox Business
+https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
 #EXTINF:-1 tvg-id="SkyNews.ie" tvg-name="Sky News" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/sky-news-uk.png?raw=true" group-title="政治经济" source="Gary_s_club",Sky News
 https://tgbot-sub.sharewithyou.dpdns.org/live/yJayA9J52CMDzLnyRU5qFeiSriG04TjHcyjsAE6dvezQUdTdlzTAaiJDSSfIp-EjQN43HhMr9VSGTT6RoDGkHUcA0E2p2s5IoqG3qUEgrJzoceOnLPNHsNmcRoP2293EpJFvzytWV0iXYz5Lljb2HivBgEcSQCHcA57hdPgU9EOmuRjuFcCwatR0YzfhBTwVzQQVDpN0HFeQLx71GM3YmMZNrZ5KVH5QLp-Llcth2BLnM9-V0wlCfqFW2sXndphffEb9uiK_q-YUUTKBJhp9feN5F9Pq_NX8Kw4hTX2ZTpA.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="SkyNews.ie" tvg-name="Sky News" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/sky-news-uk.png?raw=true" group-title="政治经济" source="Gary_s_club",Sky News
@@ -133,6 +137,12 @@ https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
 https://tgbot-sub.sharewithyou.dpdns.org/live/eUtvGQRicQdXfbeL727CDt9rk4J1dOa5s14FUAfWV6b9BUQRoFL5WAUXRuz6eYcWJtGnhVN14jW0qLQNXCpxokKOkgV9b0XlLVOUdL9cy-WWVhAW0a5GbDT7P0taHKWcdn-KumTJmMIsnenmr68j0Zuy7nvQxbcZ_zukM3FXClGc8n8jvFGNdzhB6QHU7dWcC3LSTJ0wzImgzf1be_1il9X9PsuSfpOzmsOy-m0tkE5vy92XNobmzRCyfdQjJtQkrePgnRzJb_gA0WBNiaPlj-kx5unmQWaOV6LNc7QgoElJi_XJcQdu61sV02He91-KKym0.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="CBCNewsNetwork.ca" tvg-name="CBC News Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cbc-news-network-ca.png" group-title="政治经济" source="IPTVorg" x-origin-name="CBC News Network" x-quality="1080P",CBC News Network
 https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="CBCNewsNetwork.ca" tvg-name="CBC News Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cbc-news-network-ca.png" group-title="政治经济" source="IPTVorg" x-origin-name="CBC News" x-quality="1080P",CBC News Network
+https://d2ny9lo79ujali.cloudfront.net/CBC_News_International.m3u8
+#EXTINF:-1 tvg-id="CBCNewsNetwork.ca" tvg-name="CBC News Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cbc-news-network-ca.png" group-title="政治经济" source="IPTVorg" x-origin-name="CBC News" x-quality="1080P",CBC News Network
+https://amg00788-cbc-amg00788c4-xumo-us-3045.playouts.now.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="CBCNewsNetwork.ca" tvg-name="CBC News Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cbc-news-network-ca.png" group-title="政治经济" source="IPTVorg" x-origin-name="CBC News Network" x-quality="720P",CBC News Network
+https://cbcrclinear-tor.akamaized.net/hls/live/2042769/geo_allow_ca/CBCRCLINEAR_TOR_15/master5.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-name="ABC News Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="政治经济" source="Samsung_TV_Plus" x-origin-name="ABC News Live",ABC News Live
 https://jmp2.uk/stvp-USBC39000171G
 #EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-name="ABC News Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="政治经济" source="Pluto_TV" x-origin-name="ABC News Live",ABC News Live
@@ -155,6 +165,8 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/88tIGKIUvR01nKgQ7_vSJ4Q_eYn1FxS-Oi
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 #EXTINF:-1 tvg-id="CNAInternational.sg" tvg-name="CNA International" tvg-logo="https://i.imgur.com/xWglicB.png" group-title="政治经济" source="IPTVorg" x-origin-name="CNA International" x-quality="1080P",CNA International
 https://freem3u.xyz/api/live/play.m3u8?vid=112
+#EXTINF:-1 tvg-id="CNAInternational.sg" tvg-name="CNA International" tvg-logo="https://i.imgur.com/xWglicB.png" group-title="政治经济" source="IPTVorg" x-origin-name="CNA International",CNA International
+https://mumt05.tangotv.in/87NeALx2CNA/index.m3u8
 #EXTINF:-1 tvg-id="KBS.World.24.us2" tvg-name="KBS World 24" tvg-logo="https://i.imgur.com/7DqgELX.png" group-title="政治经济" source="Gary_s_club",KBS World 24
 https://tgbot-sub.sharewithyou.dpdns.org/live/39DlnRt91ZidE70eQxpReLKgg_QNC5BwJjP7u1ItWwxYNZAjJQTKydUAWwaXxjOc3K0cMg6z0UoLdRSGSDvB5LXHT6SjqKiaKgUGRp3MUz3GwFLhtm4vz5QlZo2Sb1VtyczSF2bXxkxuZqZAszFczzaQrxSS78BquouFmC2guVgs0lUTiDMt07jdoxq0am3frwVYp5Wt9no2_H5GF7o1BOSEgqeARmr_0GlsXtHk6MNs7OcbkIMWYhMY6z30I83CAEpEcaLQqv2_z-HoXP-uuqN3utl_3uYUjEIItrvBDjHmw7aECG65hEcJjp8.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="KBS1.kr" tvg-name="KBS 1TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/KBS_1_logo.svg/960px-KBS_1_logo.svg.png" group-title="政治经济" source="Gary_s_club",KBS 1TV
@@ -163,6 +175,12 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/o-ijGHGSPIGXg5-r8_PX9PUrhBuK8kKH3I
 https://jmp2.uk/stvp-IN2400006S3
 #EXTINF:-1 tvg-id="WION.in" tvg-name="WION" tvg-logo="https://i.imgur.com/Wc5Z3iS.png" group-title="政治经济" source="IPTVorg" x-origin-name="WION" x-quality="1080P",WION
 http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8
+#EXTINF:-1 tvg-id="WION.in" tvg-name="WION" tvg-logo="https://i.imgur.com/Wc5Z3iS.png" group-title="政治经济" source="IPTVorg" x-origin-name="WION" x-quality="1080P",WION
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+#EXTINF:-1 tvg-id="WION.in" tvg-name="WION" tvg-logo="https://i.imgur.com/Wc5Z3iS.png" group-title="政治经济" source="IPTVorg" x-origin-name="WION (Adaptive)" x-quality="1080P",WION
+https://raw.githubusercontent.com/Alstruit/adaptive-streams/alstruit-10_23_in/streams/in/WION.in.m3u8
+#EXTINF:-1 tvg-id="WION.in" tvg-name="WION" tvg-logo="https://i.imgur.com/Wc5Z3iS.png" group-title="政治经济" source="IPTVorg" x-origin-name="WION" x-quality="720P",WION
+https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
 #EXTINF:-1 tvg-id="NDTV24x7.in" tvg-name="NDTV 24x7" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/ndtv-24x7-in.png?raw=true" group-title="政治经济" source="Gary_s_club",NDTV 24x7
 https://tgbot-sub.sharewithyou.dpdns.org/live/PJc_HvR8yqAYSMFkS1X6kNRbqBQp2J4N-YAD2c_J9wP3WpEuRP5nOZG-kU_psCwvugutwzsxjdPMVyLINHPLoSzPtVT3XD8SnDsiTSCkFvgHOewSLYTf5-QNG0-Zczu3_ZEy8uxV9Unvf-WJFQG4lLU5dlC111EKGpSj29XdP34pAjKUgvCht8gSpySzKJ7YVZokPy8xuphPCqsKG3vdjszFzwtqC38JC60AxuwUyxXmJROQv2O2dyNVkLr_lfTXmA_bXTEQFOMWteM_LIaiYTWflNOVEMPJ0FtZWzLb_ZPpeGVKJ-czl318jsL87XXLlGWkkw_rv02lB2-T_2ZEZCHgGEyUOcUUsWEItZ054Sg6jXsO3RlYEi_whtaKXD279djXHQbcVULghU0ix5Oj5HAf72nQBVS7ksDlV0Or8OOoOTT12NsFHHaKaq56mG2sFLNA60-uFuhh3FtwM-urouxH49fx84cPGaz8o7kNl_mazifv8KIkNRcU7By8n2Otgukmixq1J85ibJl887_y0DkPRtl6bpIMjwDzfIYP9eU3gs4DH2Pd5ZSVrvX1e60__vFPnlVDx6rRhrSLywXHNCBIvz2dYUFK2L4ULi-ZAb7TIR4P4BWaCgWVLxm5u3c7EpmZn0NxtkpFjvBhDB0ruPPg3HlvA2LSd4IwFwWT0lqOtkBmjcrpkFdMOdj3uqIdMBpc6_Q8WdGDu5hvylqzEvuf_etB3rE1iANp60MgLSQ3Eif4yOocyDz8Kt8h1_DyMZMvTVI4Yq8P18yhrw0cbhtJfEmhIoQl_Dzs6UMlIo9t2KFi0o-VwQO2B25m_twtCg2vwQ4BoOJAHbMeJLiSv2ji2cEmN70JflIgXCOMcB641XaIXumMS-yGDrutGCanT5b-Jjf2WSQq4jtEQstUCG3NW-_UcLGGJaVE_B0_HYNdiHVaZe6G0MPbbayZEGGDxLdZVNG6hIXr4yarnoDnFXxFWKxSTacBUWxxdmGw4fuY4HDvwHdinvfim_M8PNj545LbVQ4FdyKREZ2YUoEgqmY9i5PnuIhW2nIZ4FVT1R2fSClcowTyaimBJ_jByU3D1I9LejEEJqD_SpjSyQ7ifAMome5tbFvWulmwcE5S-COTGyfSX6NZ5OR-neaAMyeRl7IjYl-dsVB_dU1pIi380AUbLQytAXJq8z1WuykVhlMz7H0e6TD0XMylktE91cKq42BpE5XaaegW-vxPCuNraiKH9igRyFY8wgCtlbWU-FuRdYEi2gNhyEQ6xnm8FwP4KeTYafc2j1HWQybnaFtVvBXNxlPNHOWndf1Ps5_H4Q9GnC2K7iPNFXGa7KbDcX1zk-YMzP3EXMivU41-OHGP_cLZf-XOz9GgtIuV5sDs22U8CCB96bzGsRF7LUpeeCtIQxDUxSK4qXe9E0_PTNvT0Dhe0p7Bzz0rDUkGTEQNhUjxLuNppuhaBOkx1gOSyZ0GeZLzj5jfaPtwbRpooQBHWgWP-sZdQdJLZ7G3ui0IEv-FvkFob24FOhW5G4fYy5WtqjLG0tx-KbZKKajBazT6RhnIOLR3d1P4MzkhIgfiuiD-Z-NnBZQLnc2V90uQawVGlvnYT-jluUXP2gORKkRpPlt626IP3THf4btEv3eRopleQz_k0v7HmQFW8uPwuYsfdYBYJH_LfX83rOW_C783zhBcHL15wq3V3KFKUxfX8Q4nKit9lgifTmFMFp7aJBh2OJfnhStLiOZlCwQy7FtqC7t5x1ncToDpnrUgohMjYGm9lwEM0wQ4xwK1f9sos-5ewRX5hhGzaVjJvbE-YaV2rGnQ_WdoOG6q47EW_VW9O1veRC7af8cTbQbLMomabFaw8DJUMYhb4_zofNALiCf9oWkafXwPc-aHOzm67I5Z9n128lH0Cp_DE5jQjg1ZjdP-bOZbl8mmKWcOECEwu1idqZ2G2jDh08OxF_yvplJdubB1gWHOblTxCkDpsPKIpIT001MR9-qF4RvE5ZwVoAyKfaNo_Cj9k-4.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="NDTV24x7.in" tvg-name="NDTV 24x7" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/india/ndtv-24x7-in.png?raw=true" group-title="政治经济" source="Samsung_TV_Plus" x-origin-name="NDTV",NDTV 24x7
@@ -177,6 +195,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=111
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AfricanewsEnglish.fr" tvg-name="Africanews English" tvg-logo="https://i.imgur.com/5UxU4zc.png" group-title="政治经济" source="IPTVorg" x-origin-name="Africanews English" x-quality="720P",Africanews English
 https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
+#EXTINF:-1 tvg-id="AfricanewsEnglish.fr" tvg-name="Africanews English" tvg-logo="https://i.imgur.com/5UxU4zc.png" group-title="政治经济" source="IPTVorg" x-origin-name="Africanews English" x-quality="720P",Africanews English
+https://mumbai-edge.smartplaytv.in/AfricaNews/index.m3u8
 #EXTINF:-1 tvg-id="SABCNews.za" tvg-name="SABC News" tvg-logo="https://i.imgur.com/liLta8j.png" group-title="政治经济" source="IPTVorg" x-origin-name="SABC News" x-quality="720P",SABC News
 https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
 #EXTINF:-1 tvg-id="TVB.News.hk" tvg-name="TVB News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvb-news-channel-hk.png" group-title="政治经济" source="Gary_s_club",TVB News
@@ -185,10 +205,22 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/lAClxlXKesfsB23zfk2_bVF9RXZV3jz_iz
 https://tgbot-sub.sharewithyou.dpdns.org/live/NSwSGmbUqYEKwMN9qpCaj4ndxnx2cD7lP6igOS-stZXBY-afVcvyKKGG1W_ZxaYEAN-e91pHM3TgaZbeKmgc8uc3JCL2BjqSw8tyAcy5-bvGPD1c0CZJHP-t4UexyaPlpKy_tjLYy3e83O47XbX6vO8E7RcEm9pHFTbgHOMKqkc5KnSF5Y5NDw64Q82mW64yqJ5wLJqQg0fBLVHTeiBCCrmG1uGuNFhdcxoyo7cw7EoRIjTcV5rPMp9khc0YweO8p7Oty3EXHfviwk6eBRSkmON_UwqApGlb2y2qtYuTMiDWl5SQt3EO5Q.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="凤凰资讯" x-quality="720P",Phoenix InfoNews
 http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
+#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="凤凰资讯" x-quality="720P",Phoenix InfoNews
+http://php.17186.eu.org/phtv/fhzx.m3u8
+#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="凤凰资讯",Phoenix InfoNews
+http://125.210.152.18:9090/live/FHZX_1200.m3u8
+#EXTINF:-1 tvg-id="PhoenixInfoNewsChannel.hk" tvg-name="Phoenix InfoNews" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-infonews-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="Phoenix InfoNews Channel",Phoenix InfoNews
+https://op-group1-swiftservehd-1.dens.tv/s/s23/index.m3u8
 #EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="Gary_s_club",Phoenix Chinese Channel
 https://tgbot-sub.sharewithyou.dpdns.org/live/WE1lxpWf2qPWS32z-Ii6k2c0RxSRKHQU7qIWEIO-_Qk1LGhVHLmuzxE2Vl-RalCtMBGzEGqaS1Z6D-kSkXQd1AT7mGnb8M2DKS58ftVN9qhSd0lBlbANts8FwdhdYZcudyPEcdV1bajOrTjX3C4VW_HHQC4Gcx7D7TztHRJKmS6hnVfPfid6I3MureYvpwKj910loroCh4n8F3ixntjbkSroMXnC5DHCxTX8LUwH4UwupX0H50JLVslE7aSgwyLi4e9BUhHElbYgfJLSXStGAuk07fENjTox112xCRjVr0FqM0-L_U8fsA.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="凤凰中文" x-quality="720P",Phoenix Chinese Channel
 http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
+#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="凤凰中文" x-quality="720P",Phoenix Chinese Channel
+http://223.110.245.139/PLTV/3/224/3221226922/index.m3u8
+#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="凤凰中文" x-quality="720P",Phoenix Chinese Channel
+http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
+#EXTINF:-1 tvg-id="PhoenixChineseChannel.hk" tvg-name="Phoenix Chinese Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/phoenix-chinese-channel-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="凤凰中文",Phoenix Chinese Channel
+http://125.210.152.18:9090/live/FHZW_1200.m3u8
 #EXTINF:-1 tvg-id="TVBSAsia.tw" tvg-name="TVBS Asia" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvbs-asia-hk.png" group-title="政治经济" source="Gary_s_club",TVBS Asia
 https://tgbot-sub.sharewithyou.dpdns.org/live/hpA4xbl76K1ivFHiFvMvXwWBdBUZ68Z8rcdT4-m_6MjdfaARieW1Mzqvl8cZn1flhyzqfiSdILq6V9rJf4ZhFKr9jmNAXukN4oWFWsCUQ9wtK07uCnp_cfsDqcf_biN3oa99PCB4wlijICZyDvjPALl7qzgKWrHNxeea6ubPHYwKsIz13iIAdmqS6ffoP6oe4jNnv1c1JljgaENug3sHdaz5UnRkeQz7UGVmAlREoj9DfRmIC_hkqVRehKJObMIOEbPQghc0Jo3MXWWJBHauIa7kZ0dXH0i307MPfN_5QDSOLvPdL_8NTQ.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="TVBSAsia.tw" tvg-name="TVBS Asia" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/tvbs-asia-hk.png" group-title="政治经济" source="IPTVorg" x-origin-name="TVBS Asia" x-quality="1080P",TVBS Asia
@@ -197,22 +229,48 @@ http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AlArabiyaEnglish.sa" tvg-name="Al Arabiya English" tvg-logo="https://shahid.mbc.net/mediaObject/7cfc0baf-1201-477f-b722-d3099fafe17f?height=230&width=512&croppingPoint=&version=1&type=png" group-title="政治经济" source="IPTVorg" x-origin-name="Al Arabiya English" x-quality="1080P",Al Arabiya English
 https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="AlArabiyaEnglish.sa" tvg-name="Al Arabiya English" tvg-logo="https://shahid.mbc.net/mediaObject/7cfc0baf-1201-477f-b722-d3099fafe17f?height=230&width=512&croppingPoint=&version=1&type=png" group-title="政治经济" source="IPTVorg" x-origin-name="Al Arabiya English" x-quality="1080P",Al Arabiya English
+https://shls-live-enc.edgenextcdn.net/out/v1/07a6ab2d57b2453a91bbdd2d46b5865a/index.m3u8
 #EXTINF:-1 tvg-id="AlArabiyaBusiness.ae" tvg-name="Al Arabiya Business" tvg-logo="https://shahid.mbc.net/mediaObject/73142189-aeca-4f65-8977-d769c91e2573?height=auto&width=600&croppingPoint=&version=1&type=png" group-title="政治经济" source="IPTVorg" x-origin-name="Al Arabiya Business" x-quality="1080P",Al Arabiya Business
 https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SkyNewsArabia.ae" tvg-name="Sky News Arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="政治经济" source="IPTVorg" x-origin-name="Sky News Arabia" x-quality="1080P",Sky News Arabia
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
 #EXTINF:-1 tvg-id="SkyNewsArabia.ae" tvg-name="Sky News Arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="政治经济" source="IPTVorg" x-origin-name="Sky News Arabia" x-quality="1080P",Sky News Arabia
 https://stream.skynewsarabia.com/ott/ott.m3u8
+#EXTINF:-1 tvg-id="SkyNewsArabia.ae" tvg-name="Sky News Arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="政治经济" source="IPTVorg" x-origin-name="Sky News Arabia" x-quality="720P",Sky News Arabia
+https://stream.skynewsarabia.com/hls/sna.m3u8
 #EXTINF:-1 tvg-id="AsharqNews.sa" tvg-name="Asharq News" tvg-logo="https://i.imgur.com/bqRC3sl.png" group-title="政治经济" source="IPTVorg" x-origin-name="Asharq News" x-quality="1080P",Asharq News
 https://live-news.asharq.com/asharq.m3u8
+#EXTINF:-1 tvg-id="AsharqNews.sa" tvg-name="Asharq News" tvg-logo="https://i.imgur.com/bqRC3sl.png" group-title="政治经济" source="IPTVorg" x-origin-name="Asharq News" x-quality="1080P",Asharq News
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-asharq/10ae30c64e21402c8116a7fb1e5aa789/index.m3u8
+#EXTINF:-1 tvg-id="AsharqNews.sa" tvg-name="Asharq News" tvg-logo="https://i.imgur.com/bqRC3sl.png" group-title="政治经济" source="IPTVorg" x-origin-name="Asharq News" x-quality="1080P",Asharq News
+https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/manifest.mpd
+#EXTINF:-1 tvg-id="AsharqNews.sa" tvg-name="Asharq News" tvg-logo="https://i.imgur.com/bqRC3sl.png" group-title="政治经济" source="IPTVorg" x-origin-name="Asharq News" x-quality="1080P",Asharq News
+https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-int.png?raw=true" group-title="政治经济" source="Gary_s_club",CGTN
 https://tgbot-sub.sharewithyou.dpdns.org/live/7NuQGCphABV6dOx4btqZqunpeYS_l2iZaTOVuCBuBdTLtLJg5z-3rtre0G1VW5aN_6Th_WAx1_hBcq6ub-aEIoUW__7crWcvZWgicn2R0c-5vLXluchswdjv3lKjbd-PVJjipOsNLcM2V1UcQpC1FPhNk42ySIvkXcCyttob_WfcwUgXkEtnbx1WeXdJwo9wbIJQJQP2eoDj5Gp-SlR2VkIImqgTS33wAiwKKaARr33LlOJzvl66Be1W7ZxwWVksvsg4gJo18YJ7ontTzJeDEv_v1XRIgEQCWtxaPudEqC0ZKlzUzkvT8I8.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-int.png?raw=true" group-title="政治经济" source="IPTVorg" x-origin-name="CGTN" x-quality="1080P",CGTN
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-int.png?raw=true" group-title="政治经济" source="IPTVorg" x-origin-name="CGTN" x-quality="1080P",CGTN
+https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
+#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-int.png?raw=true" group-title="政治经济" source="IPTVorg" x-origin-name="CGTN" x-quality="1080P",CGTN
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
+#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-int.png?raw=true" group-title="政治经济" source="IPTVorg" x-origin-name="CGTN" x-quality="720P",CGTN
+https://0472.org/hls/cgtn.m3u8
 #EXTINF:-1 tvg-id="i24NEWSEnglishWorld.il" tvg-name="i24NEWS English World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" group-title="政治经济" source="IPTVorg" x-origin-name="i24NEWS English World" x-quality="1080P",i24NEWS English World
 https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8
+#EXTINF:-1 tvg-id="i24NEWSEnglishWorld.il" tvg-name="i24NEWS English World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" group-title="政治经济" source="IPTVorg" x-origin-name="i24NEWS English World" x-quality="1080P",i24NEWS English World
+https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="IranInternational.uk" tvg-name="Iran International" tvg-logo="https://i.imgur.com/55RpaF3.png" group-title="政治经济" source="IPTVorg" x-origin-name="Iran International" x-quality="1080P",Iran International
 https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8
+#EXTINF:-1 tvg-id="IranInternational.uk" tvg-name="Iran International" tvg-logo="https://i.imgur.com/55RpaF3.png" group-title="政治经济" source="IPTVorg" x-origin-name="Iran International" x-quality="720P",Iran International
+https://dev-live.livetvstream.co.uk/LS-63503-4/index.m3u8
+#EXTINF:-1 tvg-id="IranInternational.uk" tvg-name="Iran International" tvg-logo="https://i.imgur.com/55RpaF3.png" group-title="政治经济" source="IPTVorg" x-origin-name="Iran International" x-quality="720P",Iran International
+https://live.livetvstream.co.uk/LS-63503-4/index.m3u8
+#EXTINF:-1 tvg-id="IranInternational.uk" tvg-name="Iran International" tvg-logo="https://i.imgur.com/55RpaF3.png" group-title="政治经济" source="IPTVorg" x-origin-name="Iran International" x-quality="720P",Iran International
+https://live.playstop.me/1816184091/index.m3u8
+#EXTINF:-1 tvg-id="IranInternational.uk" tvg-name="Iran International" tvg-logo="https://i.imgur.com/55RpaF3.png" group-title="政治经济" source="IPTVorg" x-origin-name="Iran International" x-quality="720P",Iran International
+https://live.playstop.me/LS-63503-4/index.m3u8
 #EXTINF:-1 tvg-id="TRTWorld.tr" tvg-name="TRT World" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/turkey/trt-world-tr.png?raw=true" group-title="政治经济" source="Gary_s_club",TRT World
 https://tgbot-sub.sharewithyou.dpdns.org/live/0YXI3k_YLlzKvHVSGrXd12nX6QOp5QujOUHa1fqra_tH__aAx6Smdvqm1Ha5F5W8CrQT35yckh014KFQ2eEBZWfbv2A7Ou-8vOUHOU-grggwFSy5fBIKgROXoWKbfkKcXJ43UvFB0DYMCLi_4uChg3MvP4AA_RcJ9deDVT7-IToFOdg5QrvZl06cFsEwd8-yIyt-0qKpY0fXUh78CJGx0qTpow7ewmvkmtDEV43eDduQYq-WLZu-p_7vhrD3o568Zj5BRTRECvQZ6UBskHNEb8YYZqwj.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="TRTWorld.tr" tvg-name="TRT World" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/turkey/trt-world-tr.png?raw=true" group-title="政治经济" source="IPTVorg" x-origin-name="TRT World" x-quality="720P",TRT World
@@ -237,6 +295,8 @@ https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PressTV.ir" tvg-name="Press TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" group-title="政治经济" source="IPTVorg" x-origin-name="Press TV" x-quality="720P",Press TV
 https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/master.m3u8
+#EXTINF:-1 tvg-id="PressTV.ir" tvg-name="Press TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" group-title="政治经济" source="IPTVorg" x-origin-name="Press TV",Press TV
+https://live.presstv.co.uk/hls/presstv.m3u8
 #EXTINF:-1 tvg-id="RT.ru" tvg-name="RT" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/russia-today-int.png?raw=true" group-title="政治经济" source="Gary_s_club",RT
 https://tgbot-sub.sharewithyou.dpdns.org/live/-j_QRjlYBzWqxmXjQyI6XyzMI7wkJvkfrWQgsLD3UkZApsIo5gXf7WQwTeShL46UkTpoe-mrIGxktOwjKOoDS_eNMGzzTgjnjAFUk5acsBN1XhmZ-1pCxb8A2E0CZXhuimsfKsXaPwUcOYfhOplGDrRzl6c-Vq6os-5H6CrKpFjcnQ7b5sju_evj9BQp8Fl-KJW2egivEikWujB15feEaayPf9Y8gKErbvh2Lag3uAK6weGF7E6CjLhpRp7Wt9t3uQpNhN1s9Z7Sj_thIznTSQ.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="RT.ru" tvg-name="RT" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/russia-today-int.png?raw=true" group-title="政治经济" source="IPTVorg" x-origin-name="RT HD" x-quality="1080P",RT
@@ -345,6 +405,8 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 https://tgbot-sub.sharewithyou.dpdns.org/live/006Xthx4TQqYs4c4d629qpYrCp1_72IpkeFCOAHb_rns8Y_hcMuatfzC8__Fkt8NrNSnxQNlY1fqEJMafrrGrVVonYbr2VBy-VP5gM5jNZa6AwCGCGbApcz3Qbmm3mpCMQg4jGfWAL2gVSF73-96G94KajaQ-D_DejJw5vciwcXoob2HmBiR47YeO_MP5D2PVB7lmvEtJfEtxpVxvJ_IaF-uIWFDlYj8gY4UFiz4n0me1_nnsm98VTf-JaIyjCMOAYLkmzknthPz8R_Y83H19BLDrZbFjmkiwJHt2HWIqSIiUBWXh3qUd4ObULcwXA.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="NFLNetwork.us" tvg-name="NFL Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nfl-network-us.png" group-title="体育赛事" source="IPTVorg" x-origin-name="NFL Network" x-quality="1080P",NFL Network
 http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="NFLNetwork.us" tvg-name="NFL Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nfl-network-us.png" group-title="体育赛事" source="IPTVorg" x-origin-name="NFL Network" x-quality="1080P",NFL Network
+http://edge02.cdn.omxx.net/live/en/us/unit/nfl_network/index.m3u8
 #EXTINF:-1 tvg-id="NFL.RedZone.HD.us2" tvg-name="NFL RedZone" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nfl-red-zone-us.png" group-title="体育赛事" source="Gary_s_club",NFL RedZone
 https://tgbot-sub.sharewithyou.dpdns.org/live/bFTruFhvvpwuGY4YrDAhuMKcmmdQ-MHTcxq3J9fK_Bm3Y6lzMIgj3oHFV06FLzstWNkS3LToq8O6G9ZkhpueNBiokvnMOikHL43X7lqcWgLkyuouoLM9auHTPBu242RfUp9nLx59c5mWFAOPINR_otEje49pwBtty-g6A3MxZHcHv4uTyRlnC8_nk-GC_4b1A2w7_VV4034xObN3nOI4vR6DLTtUIQ-A22QRELBKPh83sfFtuyIRJb7stU38beWxC5Mmo6lag246fgMrQV-21Y0c-vGfIvTKEw_9sBXjRcIcj8LLXVg-f_1lOaGDnA.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="MLB.Network.HD.us2" tvg-name="MLB Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/mlb-network-us.png" group-title="体育赛事" source="Gary_s_club",MLB Network
@@ -461,18 +523,26 @@ https://jmp2.uk/plu-65b14aae0cb1a100087a216e.m3u8
 https://tgbot-sub.sharewithyou.dpdns.org/live/_rVROPS1EamadqH7KqKwqyl1DXsLHhWelbELynD354KO5TwqatVknyDoYua15mbdp5fCeB-LTsH0CBTX4CWn4RcYUfUGr_B_tRJdvQhRG36sJFLdMontOgsHlebGC5cFaoLnhyYtv1dbYgx1nRE80-h6n5qb6TY8kUjNMWYl8h-ZP9_Kcxdzyo10gL6vQZ3F523PYK88HMCtToycsu18hATb0-lbJG2_PzLBaen7CLfZGvoYx3fkudw08aCSNINJPm6I6J3ip006GEZ7dHScYxtl063YcgR6wi9uFNEfSU86HutChwRqCSrlbHO-.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="FightNetwork.ca" tvg-name="Fight Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fight-network-us.png" group-title="体育赛事" source="IPTVorg" x-origin-name="Fight Network" x-quality="1080P",Fight Network
 https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8
+#EXTINF:-1 tvg-id="FightNetwork.ca" tvg-name="Fight Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fight-network-us.png" group-title="体育赛事" source="IPTVorg" x-origin-name="Fight Network" x-quality="720P",Fight Network
+https://a-cdn.klowdtv.com/live2/fight_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="BigTenNetwork.us" tvg-name="Big Ten Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/big-ten-network-us.png" group-title="体育赛事" source="Gary_s_club",Big Ten Network
 https://tgbot-sub.sharewithyou.dpdns.org/live/8oPtRDtH9Qo0irK-wKGS-hHI1cGeRLClEqRJMsuwTPiVcZMAwIWBVexuK2r8h882LsXzqlP3g5_yBKzOUJ9PZegcxXR8EyFe3Za1BeSSWPtsgZIU9KCOC5Shf1t1UI3cG6hdJ04i55QrurhdTQWJJpfc7QDIOWZfZZpsFqo-PnTR8XplpE9zSPj4xGQW3SuRL3Es-ktkMxTzzKuiJP3CTQWTC9BM7rsFQgrIa3j6FSmYqpKLV9m6tjaWXXZEWPxH97dWwJAuki6E6trZzHezPQAZRqB8XtqjoXTQKROfHF46wM_rB4R34g7WIoKO71Imbxg.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="BigTenNetwork.us" tvg-name="Big Ten Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/big-ten-network-us.png" group-title="体育赛事" source="IPTVorg" x-origin-name="Big Ten Network" x-quality="1080P",Big Ten Network
 http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8
+#EXTINF:-1 tvg-id="BigTenNetwork.us" tvg-name="Big Ten Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/big-ten-network-us.png" group-title="体育赛事" source="IPTVorg" x-origin-name="Big Ten Network" x-quality="720P",Big Ten Network
+http://23.237.104.106:8080/USA_BTN/index.m3u8
 #EXTINF:-1 tvg-id="SECNetwork.us" tvg-name="SEC Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sec-network-us.png" group-title="体育赛事" source="Gary_s_club",SEC Network
 https://tgbot-sub.sharewithyou.dpdns.org/live/M9cQl5em5NMVVYM9oYbnYQD2ica7b1dOQpsewAyUxcqZQJnuiwGhX7shNfJWUqpxVw8P9Dfaze8FY9a7CSdYEgLAjDfiFt_m0he0T0T2g62S-JmdDwEzDqpijRZO1fEeYB98CxNaVN1vEM-QBiqFUqe_q6A-KPINIJr_B5LAAx9OscqG3fspSgiEK2yfuBSmWzumcfi3mh8KwpU51W7sUXQtZj3Jnv8IkjqGY8yxOWVDeLirrVMxTjFFsu5mxQtrWY7Tknud1unSQ0UFOTThRxUQSZI834myiKiopSPuauV9FgI-OzsgjYcJNZcimg.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="SECNetwork.us" tvg-name="SEC Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sec-network-us.png" group-title="体育赛事" source="IPTVorg" x-origin-name="SEC Network" x-quality="1080P",SEC Network
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
+#EXTINF:-1 tvg-id="SECNetwork.us" tvg-name="SEC Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/sec-network-us.png" group-title="体育赛事" source="IPTVorg" x-origin-name="SEC Network" x-quality="720P",SEC Network
+http://edge02.cdn.omxx.net/live/en/us/unit/sec_network/index.m3u8
 #EXTINF:-1 tvg-id="Willow.us" tvg-name="Willow" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-us.png" group-title="体育赛事" source="Gary_s_club",Willow
 https://tgbot-sub.sharewithyou.dpdns.org/live/7MfEDM5GQ_qsE1vJfDuQuA9ay5ojDEotLISIinj2QS3Bn_J3gIfBxxlm59S7CjsBe-Gf0q7nbiQb2NxreqzFLu4ZZLKxKKQaIasUfYM6bF8ZUe7iff5MHTXIe06GmzyaXFb1huoRfiv4N28MXm11E73ILc4p2hTusT6MnCNPuj0DpE77TYC25WLGPjDGELbrHzve3xzgOKB1aqYS7VNnyZzEUOLC2rqoA0guShT9QPwOWRVM6jpz4W0nbnyPsp7zG-2kIPS7YZF3oVaS23ymGv9aodKuYg2zTYG2acPvfaa3s45tSYt6hQfne_cUM4Yq9w.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="Willow.us" tvg-name="Willow" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-us.png" group-title="体育赛事" source="IPTVorg" x-origin-name="Willow" x-quality="720P",Willow
 https://tvsen5.aynaott.com/willowhd/index.m3u8
+#EXTINF:-1 tvg-id="Willow.us" tvg-name="Willow" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/willow-us.png" group-title="体育赛事" source="IPTVorg" x-origin-name="Willow" x-quality="720P",Willow
+https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="体育赛事" source="Gary_s_club",Willow Sports
 https://tgbot-sub.sharewithyou.dpdns.org/live/sDcDtH10zL4bGtjGFKPJMwHX4-54FleaWtU582xpoV5IhEdboefZd8yI-NP3a3sVD4QDVVgj7pRzF7250xmsZ_XwdHCijuJyTcIQK34OoKOQPLgEtF0SLU7y8BWfCEFVrO7CCry7WblD4dJ5y0423HYzydnvVNv3hMyleQ9T2mSiY4RwvJ9GaAVhBTEK3BWz5N-QQ9nUa7EwAasKFcOrKWFZcglwwH0oD8s_hhJQCShYJR_biwjLiVGYbMBAhhnh2MXXfD-tYVzUvhqXplQRQavTmJ9RGy2Cxdp76jf-b7z_IUdsxabIFwq5HQ0E0R_Lj5HWOkIpa6Zekz-b9tWkYtX5ZAggUkmoMdNEDpzLJvR8Nyjp0VsQkhIKIu5zbqxQsEfer3YoRjzxVXoH6HJEY8fbQjVOyPIdxsVr0RzDHmHe9RU.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="WillowSports.us" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="体育赛事" source="Samsung_TV_Plus" x-origin-name="Willow Sports",Willow Sports
@@ -539,6 +609,8 @@ https://jmp2.uk/stvp-DE2900003ED
 https://tgbot-sub.sharewithyou.dpdns.org/live/dkErXvNlMpQiiOvB4hog0_ksbbPOK68_1lBxWKGSPixYSfgvuaDAadbRzgX_NBiN9FremMIVU-7zonBS2sn5JSoci-bAZZ7QUWNSIpBlXiJJLAeIeWOINj4QFEUBJoe868bE3B799BjxrISUwSU9ET5hIUWhbdUw3-1g8VzHoT1uYwoHWFX21Mnd3vqo4DuTkD8gJSL8-_Sd9za4D0pshNoh6EKPugnOFIehQp69XMYRPDlEQZEjhnZHkMB2R32zU7XHzGL2zYFa12iFLqsDL4oOS3AV5y_99AUNjzAPMLklOS6rnQlQWumLl5A0E8C2OZcUoQ.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="DiscoveryChannel.us" tvg-name="Discovery" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/discovery-channel-icon-us.png?raw=true" group-title="自然人文" source="IPTVorg" x-origin-name="Discovery Channel" x-quality="1080P",Discovery
 http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.us" tvg-name="Discovery" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/discovery-channel-icon-us.png?raw=true" group-title="自然人文" source="IPTVorg" x-origin-name="Discovery Channel" x-quality="1080P",Discovery
+http://212.5.144.156:8080/discovery/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.us" tvg-name="Animal Planet" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16331_dark_360w_270h.png" group-title="自然人文" source="Gary_s_club",Animal Planet
 https://tgbot-sub.sharewithyou.dpdns.org/live/5NMfEVGtnDsS9E85ahaZdrhTCG4ZyvPR4OfARZ0rZFDJM8XKGJNQUfCk2gqhn-Pxi2BgkoayofShsND1icZ4LLunP0DfcmFMzXOjgyP2AVAoacLhEVE_KVn-xDvlr2m3-vccVWebs4N21IHo9P-dTaVp2SkCCOJirn5SELhXDj_9fU66xTpgl7dzZChKc1DqEjIiD9xwGwxw9lgP-wGCxUEjwIgjyrjgHNQxoUyswndbqqQ6kWpmtFUtLrb7F-qQR-jfWG0EEYjFmPeDFILSpb2zAmAO-JHgXviwmkt0VfW3O-IugpRUNVfZC1SLB4cn.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="AnimalPlanet.us" tvg-name="Animal Planet" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16331_dark_360w_270h.png" group-title="自然人文" source="IPTVorg" x-origin-name="Animal Planet" x-quality="720P",Animal Planet
@@ -555,6 +627,8 @@ http://212.5.144.156:8080/id/index.m3u8
 https://tgbot-sub.sharewithyou.dpdns.org/live/6kXQptyIRPVZ0VVddjZSCSCKRmtUAhUFVGsQCqnERuuhC8ielAFtdgepx-yDU6g7hCyU2EL4vzwR_3r0cr6vU6-bALi7BG-vC_PB1rX6PN8rBCA6n1Xm535h0NPd6_XWxHK4ymp5HSfAkx5XDZVVqU4rsFMjtwPeWBTDvWFWKAjABLUmLmBVC-xQrsxYA1Ms6caj4bWW6cIMkJMp3dXQhI0wr3Qaxfe7JbfEAXezj7eYDXT9IhzORvZoZ8gkOSXp4yoOSv9SdlviXk7JKOOnebUCYo0mv82g-PFhkvVBd2Yrba1jDdcuyMjli-sXTnJF8JOSJ4kEKOQluQ.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="AmericanHeroesChannel.us" tvg-name="American Heroes Channel" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/american-heroes-channel-us.png?raw=true" group-title="自然人文" source="IPTVorg" x-origin-name="American Heroes Channel" x-quality="1080P",American Heroes Channel
 http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8
+#EXTINF:-1 tvg-id="AmericanHeroesChannel.us" tvg-name="American Heroes Channel" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/american-heroes-channel-us.png?raw=true" group-title="自然人文" source="IPTVorg" x-origin-name="American Heroes Channel" x-quality="720P",American Heroes Channel
+http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
 #EXTINF:-1 tvg-id="DestinationAmerica.us" tvg-name="Destination America" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/destination-america-us.png" group-title="自然人文" source="Gary_s_club",Destination America
 https://tgbot-sub.sharewithyou.dpdns.org/live/bJVw6CM5is8dIMV2Vg1-AofUbGNv3fEHVXiIgpsxK5z2PfAm4y4Qvdufw8ADw-seVK1mytI1o22TCcZKhUVEsv_6qGEj2_Iog2liezWpv2nxaFneNUTIHPW8sgfZJSFCXGLPyRlrVLt0ejUOwzc6eRoUH6bOvhAPP7y_kgYcBS5qdD5IUrDXKFzSgB_fIXVFTTEqFWTK-VL4gstAwnlm_jeRZ8oRJqfV6LG6pyjeB-7QXYVW4Rl3gMxe34plK-AifXSq-yH3WrB-UNMRLItr8VP3J64M6-_Aqsh0AlROt3l575y5VOCOOFlUNbHkteUQxBeex1nV.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="DestinationAmerica.us" tvg-name="Destination America" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/destination-america-us.png" group-title="自然人文" source="IPTVorg" x-origin-name="Destination America" x-quality="720P",Destination America
@@ -603,6 +677,8 @@ https://amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv/playlist.m3u8
 https://tgbot-sub.sharewithyou.dpdns.org/live/RhrvnjJnMWgccXFCMeuSTjRpZY9q9qg17FF83hrADfOyUQycJu4BazHQFHTy3F3c84qki84zhXP25Nbwpg3w46pfUmtCO_9sN1pCnFjANVGdQzCVyQj0ThluBEQ395wNoqs5nFOjMic79Nr-l9-N9Omw654WF1R_yeasM5OxDqvAhXHglYpNdXi7jPXT9DJOgEKJW0a7MdYy0LeQEayi6tDz7KiBPQQaIVIpgU9wPAetpHf0D5a8BQp_S-cKvYCLO5KH8L5PbCjghKMLHje8xRCuwu-famiP-Y2hr3N-pT6vW6g6oU0X2Hwj.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="History.us" tvg-name="History" tvg-logo="https://tlgrm.re/images/history-channel-us.png" group-title="自然人文" source="IPTVorg" x-origin-name="History" x-quality="720P",History
 http://212.5.144.156:8080/history/index.m3u8
+#EXTINF:-1 tvg-id="History.us" tvg-name="History" tvg-logo="https://tlgrm.re/images/history-channel-us.png" group-title="自然人文" source="IPTVorg" x-origin-name="History",History
+http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8
 #EXTINF:-1 tvg-id="Smithsonian.HD.Network.us2" tvg-name="Smithsonian Channel" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/smithsonian-channel-us.png?raw=true" group-title="自然人文" source="Gary_s_club",Smithsonian Channel
 https://tgbot-sub.sharewithyou.dpdns.org/live/Avh1l_EqRBbKTFcmteRe8fE8fippHIsVshPr6n2XduwC2ktCz7Z7X2Kix4CoZaKTksuIWm9HSksjcmFAjTjRxl1YqS4Cg65uqnUovIxOS6JMD2jt9yEi1znWPueKq5lVPdEaRhqeUQWuLqqLOI7iKCMLgTilIVDbUVFfKRJi2TGUqw7ih4DI0R5jSMBXXi5WCJ4XEuOmoSI4N1phenehiNmvwL8ZzM-CUXUsXaeu-xcooRQDWiEDnA-vC27ZqoWdqtA044mVlJAJHG988jGMnlp4WfD_uF-MPJ9wTpfVwOY6qhYrwkPt0ORPwmWHLDFo_v2-6wxd.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="SmithsonianChannelSelects.us" tvg-name="Smithsonian Channel Selects" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/misc/vod/smithsonian-channel-selects-vod.png?raw=true" group-title="自然人文" source="Gary_s_club",Smithsonian Channel Selects
@@ -651,6 +727,12 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo
 https://tgbot-sub.sharewithyou.dpdns.org/live/84ijFSxG1xLEck3wIzafvxJ3EXXioYj8OCYNjTCrzVHiUgDhAGjZllaopqIVL_mCod1OdYTpFFdzySNUnFVEZSkVhYlYr7qNAzih477mxnBrBGs0mmzHJZQsSa2hsQhUySfU5IndC6VK-gaJz1l1IQ_a8h-zdKjOCdeVcTKZSU3T9tTCSEVpskEgOQdVW8Ylx5kJQu7K8-SihKvAElpFlIAaWSNFdI2N62ImqSZOvlVSQcI2n8OyNuIoSxc02XxvI9eM90_ithVJ-v7H2pMQ4fbIxuOZzwNDQQPUtolZ.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-name="CGTN Documentary" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-documentary-int.png?raw=true" group-title="自然人文" source="IPTVorg" x-origin-name="CGTN Documentary" x-quality="1080P",CGTN Documentary
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-name="CGTN Documentary" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-documentary-int.png?raw=true" group-title="自然人文" source="IPTVorg" x-origin-name="CGTN Documentary" x-quality="1080P",CGTN Documentary
+https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-name="CGTN Documentary" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-documentary-int.png?raw=true" group-title="自然人文" source="IPTVorg" x-origin-name="CGTN Documentary" x-quality="1080P",CGTN Documentary
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn" tvg-name="CGTN Documentary" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/cgtn-documentary-int.png?raw=true" group-title="自然人文" source="IPTVorg" x-origin-name="CGTN Documentary",CGTN Documentary
+https://dash3.antik.sk/live/test_cgtn_doc/playlist.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/love-nature-ca.png" group-title="自然人文" source="Gary_s_club",Love Nature
 https://tgbot-sub.sharewithyou.dpdns.org/live/ljGzXjmbQT9Ij6Ous-WNR6WPeS3BFhhLap7OQ8TZ9rPQMLQS1kJcfGGCOf_A8-mCLcZiUQdSDE5XIwRiflsI_GcjH8-RTE5NRj_elti3w3LGJ41si5z3DZS-xdgvmsBBWYdPiyXdnNL162SmEO7msxYr3u9kyY_3VDyZa4N__Rqyrf_e0XoZGJ0KioMGbKlWD8t0f7GVcjPPKnxQ4uxNnLtTOu7E9g7bJ_cu8DC3KubJDi8AoTl5UhlKhgy5RTcuCVVzG_n5mEVXQ66SHyDmGuAL4rQrd-BXd3vQHnKgxZAmfBjNEBi27qPsLzC2LDH6dA.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/love-nature-ca.png" group-title="自然人文" source="Pluto_TV" x-origin-name="Love Nature",Love Nature
@@ -689,6 +771,8 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/kxjnq_E619HUl37mu6wfpZ_H1OqocFYSPY
 https://tgbot-sub.sharewithyou.dpdns.org/live/rjpNMR0t-XMlLiJ6Q1hgx163nnwWngaP3z6fFNSnsCkJnfbtIbbGpI971gM30-GQf8eyk8TgYNljdQ-BtVtlfkJhUBg8mw5kpqOLbg5RLooq34ETtNjyTykzvgZdpg_bVU5LMREFw19emZ-UAah8cFGSaBXX5yLZe6sBkIM-luj_LHwt7f47fDEdRsZHysNws5OY06VirqEzkL7Q17VvZvaUCcN-FuVdMts0UYI0NBY5JaVIPlwPvDvtZPpXLA66eIQQWQXVAQq_EzkQ3B6AXybEdGfkBkDfUDLF1XpbQlY8aA.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK TV 31" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/rthk-tv-31-hk.png" group-title="自然人文" source="IPTVorg" x-origin-name="RTHK TV 31 (港台電視31)" x-quality="1080P",RTHK TV 31
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK TV 31" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/rthk-tv-31-hk.png" group-title="自然人文" source="IPTVorg" x-origin-name="RTHK TV 31 (港台電視31)",RTHK TV 31
+https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
 #EXTINF:-1 tvg-id="TVO.ca2" tvg-name="TVO" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/tvo-ca.png?raw=true" group-title="自然人文" source="Gary_s_club",TVO
 https://tgbot-sub.sharewithyou.dpdns.org/live/PUhJ6L4VIynX2DsnUILNv0ezsFGHPYhwHYcKHyPr_Ub_MV8T-RM--X-I9tEs7c0P0KRMdizsvIHmBhtwG33rJSlALV2R8J7DmwiZ3EIWLkLB08usR6gTV920XV0iHc-SHpMu7jGSC1x3JFL4GiX6oDdnc8LAkYWP2kQdWHvtIjVOkGxiTqdZdwvNuQiDHrujlegPVaAYoao8zKHy_OAKHDqs4DrGSrFfZvRicGf1zP37WETwA8AjYOKPV64qHFUxTSx8yVjMJhRDWZszBzJlXWbe3HelP7A06VXYvxLOUCJv5g4.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="KnowledgeNetwork.ca" tvg-name="Knowledge Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/knowledge-network-ca.png" group-title="自然人文" source="Gary_s_club",Knowledge Network
@@ -737,6 +821,12 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/koclwYDI2HsM5zPdJV_gIlo_gwSQIRusJK
 https://tgbot-sub.sharewithyou.dpdns.org/live/-Bqd0qQgBrc6jvJpoXWUjkKRdmtidh7rG_SO0Ln_GH3rdH4nTfcokMJpA3YiSV1TSvVfDgd8hMdCja8upIo2Vdqh2D2gCvOK4BqJ_HwK-ADlyqeMcbq4-sQlyLUIjgRDDCeb1I_6ueZ0xtXr8dIOKXGvCLiXfZSDn-8sAbwjOeakjeEa57bVYH69wvw3fWK0ou2SWY6FhZfAgD5iDvzZME9IOQLRUPYBdo-2dgDKdBWltmNqy4ViBWOtjt0UIXDaCgv7KTItmlhx8dPk-WKpdT3EsEjXWIeg7WM51zs2lYmxzpru8wwltac8Da38nFY4BHnt1SlE7XgAwv3Uz83S5Gg6WGeWZDp7H-IBcQHrWbT5D4u5CN3wNAwVhl0.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="GB2100004H5" tvg-name="Nature Time" tvg-logo="https://d2y67h7360vjl7.cloudfront.net/NatureTime_LG_EMEA_ChannelAssetLogo.png" group-title="自然人文" source="Gary_s_club",Nature Time
 https://tgbot-sub.sharewithyou.dpdns.org/live/YDkAW4HpvbZzt78ZlGd2c053Xxz6Z08ndwS93SqDFnZyxFy5eVsGS8-rxhc6XuwF6r4Avkiqn-PFOZB2_RxhiF0LUxcfTFvcYy7LZqxOe-i7kgVy1k_HX-Xf4FPpJhqAiysAVFuw9VDlKcXhzuToqdmalicvgiQ3iE-XMdcRxWYP1OveXI5YO89a8YKO0f-eMfR-piGqPIg_qbKgDASYC374nqNpv-RlrIBhl_SvQBc-xoDdxhnFD5mjR1AO_NeaUszWO447xFZul02USR2RJEQ2-VqJfuywZmCyhXrrq4pR7_5SeDIgZej5yzGGT-6JAL-swxe7x-LOb7CKpD5bjidb9Q9Qzi_TDjtdCZO8YqEisPMQrR61bHr8Qik-gnNngolYQtsRfOqM2OG4a4dI84fytZxWt1RNGs9G-FhuXGnrihUQL08Jv6bWrP5a0MZMlyil4_1AM3NgnHCMpev226i5gISzz17XOIph9VipGcHbD9U31DVmvtyQRadg2y3i19gJTN_Z2vhMJN_Y-dPXGVm7elMOTWOhD-iivpnLsXiDiP44IDtEXOIwZlF0sLPRZ7r4u8hDhzRglGXqflnZJW5J-QKNZeA-mBG43NSzuwish_vlTP-eBQcbl-focLUxdnFWTJOj6Vi-VtGKZjFmmkXDX9dUcfZc7nOw7Edf6enRoA0RexlvUA9EnAQtITITQ0j4SGf6-uh4QuO0_NwiDFjh0mHPzMugN3sDsTwVmOOBmONHKb3mfFuHJHp24yF17OIPjHKdsER3-eW8PMuP8_SRgZOkmORhRwzaWHX8XGYYQRwVlzbt-3531idM4dSO67hxoipVo9ixm0RleVNRpUERuJ02xBh19pSbvHxdkoh-R5sWjFoFynC0S_weyulZQbxme2_8w10wX1BJIsgLhiSlY5jODc0iVD3uTkXBCfPQLm2xos9Ekf1sknytM16NS2TQ2ChvGwu0yzvIDuYM5bNX7PkQRxOHKlDh9WKNAILvmZ_UURIAsRNy228iUEnYAQKSXtKIySmDU_woySrt14TvleFk2zNa5-hKFCAPoX9kL-M77T-HDo_8JuCpN9M1vEwVD8jogs2Q-zmdE82E23u_ZBHX0IWipS3JDMglCTZssS1WlZh4nQwMzDxcEnW-BIQJRQpDJwrrVMDWHG8OO0uRIdD7D27jjA3B8Fp-Pxs_lkVcWe8zjwl1vQtMY_9Dlhdhxhla41ugDFrQAU_UcvPYhtMfejExgHGHez_xJ6Fgzs4SnPyPJXTjBWvfdjwaL6Ic5qjN4skZkihjySL2z-HpA2opxyqtU_bF9pZk6XtqU9yTFbLbOkD957KRFfizbkMpRL4TwjYO3UzveYLPNuPlRC0jw2p5vrRYMfFCHIcjHLgwwW5Hff3xo9GENBYejuJwZuW7HUawNwInis0Cg-dRcVhFiF9TI1G6ha5rXFwWHPtDD2hpNQ3ZHDj-y4xeiaJw7yvAplGomBe3OuMTt8MPMi_z1LatpMmM0bi5U-Jpbj-3Wbmfgy-4tPZwEVguW-Mg6ySvpv36SbqorZSCbWpHI9BLUpjKxDSFPoRJeiqdQ6294KjZveJHGgvDNWVpnC1ed0o4W-2QMD_xLm9dby6QwT5JmBdmUSINoC2cVLRbYsIImvg4lwan8e0G8eY54kCvghoANmJTx_Z9_aEw3pkJkG_1Dx8dShIgkpdehxkEGtRQtDyB_h3aY-m3-lo1DycE36GLQi_3v6g8Bj6NqeQKAEg2356w0roP4lsFAY9EwroOGO800Gk-jBz51MEZ6PpXDO7-O0E2RZVIP7IxElqFEdSNRMXrgRJHgeJKkLNvIkomImJsFuHcS7OGqHFOtxBAiZG5YlssKG6d6OjlbdSv3PC4O_T5nb_vPS5dorhMFDgs6RusVoXhMm04HcWaWJF9_TaAuxNFzPQUgVfg242G-oEcVtDbypBj7xV5vrKyeIMc-lwNrygzzQkuXcfN0kUq4wvwU7jEXIvNiRH6TQ1RSN_zRRYiy9HLm6gY-eZk8GVttRA0pX9ks-7xZJnH6BUCw8nIiZQNT5ARjdjWpXtaXok9mbjmGkjBXEOvxvFlX_gp0AeNMr8UeiqogP7Ef_Zhay6nY-mf8k6cCtS2xe3rxzfmAug.m3u8?u=5834683481
+#EXTINF:-1 tvg-id="GB2100004H5" tvg-name="Nature Time" tvg-logo="https://d2y67h7360vjl7.cloudfront.net/NatureTime_LG_EMEA_ChannelAssetLogo.png" group-title="自然人文" source="Pluto_TV" x-origin-name="Nature Time",Nature Time
+https://jmp2.uk/plu-60dd6b1da79e4d0007309455.m3u8
+#EXTINF:-1 tvg-id="GB2100004H5" tvg-name="Nature Time" tvg-logo="https://d2y67h7360vjl7.cloudfront.net/NatureTime_LG_EMEA_ChannelAssetLogo.png" group-title="自然人文" source="Pluto_TV" x-origin-name="Nature Time",Nature Time
+https://jmp2.uk/plu-61fc0df14159c40007250432.m3u8
+#EXTINF:-1 tvg-id="GB2100004H5" tvg-name="Nature Time" tvg-logo="https://d2y67h7360vjl7.cloudfront.net/NatureTime_LG_EMEA_ChannelAssetLogo.png" group-title="自然人文" source="Plex" x-origin-name="Nature Time",Nature Time
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6970fa30bde579fb712623ff/?X-Plex-Token=cdkCCzSxyWDGpmgNKhx3
 #EXTINF:-1 tvg-id="plex.tv.FilmRise.True.Crime.plex" tvg-name="FilmRise True Crime" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/Filmrise_True_Crime._SL500_FMpng_.png" group-title="自然人文" source="Gary_s_club",FilmRise True Crime
 https://tgbot-sub.sharewithyou.dpdns.org/live/U7NT4BSVn5xXRvgeJv_RJ3W0UKqZixq-eiKd3gE78hyr-bNNPiKDB0peTa7z8MhC6XRwzQ6BC7Nw8QOgT2_ErbkuUdr1Mrqf-fQHPyo73dNNT39NXGnoBuq9u43yXB4BVgdsDQRR6cRLqJ9jw8jszM6FA62lDdTEUl53ZPsUdHriqgvQv9Il71RZxICtSarBHZKlrHD14TJnFJCrqHk0H9aFjE4bCy4lF-wmdps82Zw1k34Uabx7l7-hA293kj2NJShXBs841XhAac0ghS9-x_ZnOktCTVOdGLpMg3dv_uLNOiRT52lTZdmZcCQ8PQPvEr9RjAG8pdEDVOTrpebQ6Ltg7_F4ZOQbClnfga9mL1JnaEDHq71yxT9qaQ.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="plex.tv.FilmRise.True.Crime.plex" tvg-name="FilmRise True Crime" tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/Filmrise_True_Crime._SL500_FMpng_.png" group-title="自然人文" source="Samsung_TV_Plus" x-origin-name="FilmRise True Crime",FilmRise True Crime
@@ -749,6 +839,12 @@ https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-68e037c4c63d
 https://live.koryocdn.org/ryongnamsan/index.m3u8
 #EXTINF:-1 tvg-id="BBCFour.uk" tvg-name="BBC Four" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/bbc-four-uk.png?raw=true" group-title="文化艺术" source="Gary_s_club",BBC Four
 https://tgbot-sub.sharewithyou.dpdns.org/live/kM90-gfuMWAcxjWBL5LEGsYJ5cGYpsWD5EvhjVeCCj4CiMnpH2x6yhxd8VjMsIDrKuki53sqgHTVgBjVsoyrjRjCMqAFJdPav2zKNi8JUgs4MWerK0Xmjo9R4aXDQZHdbzBeGiMbC0ipSKStZJGFnVdTrr54POOGJsOK6BGDyWR-JhlHQc_LXNih-LuKoY5kc4K94jHR_cdQDv8WEblN7uwAf3o-frMgA0qt0UZJLv3Ga-jKGjIfjLRXfz3oIVibcpI5fpqNTC29_h21gYx8m6_HfnXUuMnCEqwMu-ADB7UIIuZdFdCcg7PM.m3u8?u=5834683481
+#EXTINF:-1 tvg-id="BBCFour.uk" tvg-name="BBC Four" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/bbc-four-uk.png?raw=true" group-title="文化艺术" source="IPTVorg" x-origin-name="BBC Four" x-quality="720P",BBC Four
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="BBCFour.uk" tvg-name="BBC Four" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/bbc-four-uk.png?raw=true" group-title="文化艺术" source="IPTVorg" x-origin-name="BBC Four HD" x-quality="720P",BBC Four
+https://vs-cmaf-pushb-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_four_hd/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-id="BBCFour.uk" tvg-name="BBC Four" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/bbc-four-uk.png?raw=true" group-title="文化艺术" source="IPTVorg" x-origin-name="BBC Four HD" x-quality="720P",BBC Four
+https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/mobile_wifi_main_hd_abr_v2.m3u8
 #EXTINF:-1 tvg-id="BBCFour.uk" tvg-name="BBC Four" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/bbc-four-uk.png?raw=true" group-title="文化艺术" source="IPTVorg" x-origin-name="BBC Four",BBC Four
 https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-id="Arte.fr" tvg-name="ARTE" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/arte-fr.png" group-title="文化艺术" source="Gary_s_club",ARTE
@@ -757,6 +853,8 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/IAHiUkZCBJ3ElUJFzT8Ud8t-rg1UrkG8II
 https://tgbot-sub.sharewithyou.dpdns.org/live/XY7vVGl2QM6Ew7krVScXHaEdPSJLr87s8azypONYIhtKFv8YQ3rkl64YuRQmIbCoPwnH-Ic0EEgzZpaoBPW9TRnna2ZVCe5k2ghKfsECH81rmqlj1u-gfbksIIrWfPeqheWVFqV7HiiO518QAsySU6l4oldu1W2dk1IIQz_zw7Uz6b6PYcTA5wlQfzeBrLefjNbYG3CPdf3fchzMzjgPnAmlW_bvHmMyERvoO7bAodrP8QRiMZ4-z6GTUpFCGyLDO0prvzCjxffhu9KstwxvcpHRk-qB5htuVVRMYbomij1-9Hp9hsbfUzQ.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="ARDalpha.de" tvg-name="ARD-alpha" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png" group-title="文化艺术" source="IPTVorg" x-origin-name="ARD-alpha" x-quality="720P",ARD-alpha
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="ARDalpha.de" tvg-name="ARD-alpha" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png" group-title="文化艺术" source="IPTVorg" x-origin-name="ARD-alpha" x-quality="720P",ARD-alpha
+https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8
 #EXTINF:-1 tvg-id="ZDFinfo.de" tvg-name="ZDFinfo" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-info-de.png" group-title="文化艺术" source="Gary_s_club",ZDFinfo
 https://tgbot-sub.sharewithyou.dpdns.org/live/WnLq9wJV3smOhy8eEzsYri87ZkwCgBMKQ_RbpfPrEb5pxd5q8JAuUqr-27gH5lVQjv3aOFsKGc-tsch5tGqXNl02k_G5diR04UJkeAEazxGD_dmSqIKE461pXQB1kxCPa0C8YMFZ_xAYhYw2QRgn5aBca-oE2zHDWvwXV8XVLexp4gRxaLd5x7LuVu3CYrr1fXHxNjNbmIVMPFm8CARYALrEATSOgOuQhwEtvlbQXuSQAHLNGMahlR9RPMLtOC4v6OT09163vV3uDVn2i9LFyMv79SLehrFjXLs2XYVjRN1pvAJD-8UbATf5JLY.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="3sat.de" tvg-name="3sat" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/3sat-de.png" group-title="文化艺术" source="Gary_s_club",3sat
@@ -765,10 +863,26 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/OXzmgzppw6L7r2A0pe4vMIAbbXgpduxO-3
 https://tgbot-sub.sharewithyou.dpdns.org/live/qwcg8yhVIOxEm7Sn6Q_5dBGGDHYFqXp4PRAT24tfLM_P3gZX5rHPH93YxR6sP2LKy1beYSTH2kZnFvRe06CLEyPI9yewdOrK0YWOiK-0tXzIH5OppXRiK5qBeNgcOZwuigS1-IEIYKqTm1J9nHeleq0oPFiKSmOcjkoBjdDqaGP6ORDvR9h27F3sFy0lsoqrAUuqgyFYvPZcszLUKVQm1zRWtpY0P1tVuEAdNjXszmTDMNdtAwWfgBxaZjQfl0y2HWElilFJfxFLRIYiEr3miphZQvVgi462sfBOqdK-8NXN7LSDH_fV68gl14De.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-name="TV5Monde Europe" tvg-logo="https://i.imgur.com/rPAbMSu.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TV5Monde Europe" x-quality="1080P",TV5Monde Europe
 http://5.180.164.197:8080/TV5MONDE/index.m3u8
+#EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-name="TV5Monde Europe" tvg-logo="https://i.imgur.com/rPAbMSu.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TV5Monde Europe" x-quality="1080P",TV5Monde Europe
+http://45.14.84.37/tv5monde/index.m3u8
+#EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-name="TV5Monde Europe" tvg-logo="https://i.imgur.com/rPAbMSu.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TV5Monde Europe" x-quality="1080P",TV5Monde Europe
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8
+#EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-name="TV5Monde Europe" tvg-logo="https://i.imgur.com/rPAbMSu.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TV5Monde Europe" x-quality="1080P",TV5Monde Europe
+https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/variant.m3u8
+#EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-name="TV5Monde Europe" tvg-logo="https://i.imgur.com/rPAbMSu.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TV5Monde Europe",TV5Monde Europe
+https://hls01ns.antenaplay.ro/hls/tv5-monde-europe-sd/index.m3u8
+#EXTINF:-1 tvg-id="TV5MondeStyle.fr" tvg-name="TV5Monde Style" tvg-logo="https://i.imgur.com/cwC7Q2V.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TV5Monde Style" x-quality="1080P",TV5Monde Style
+https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/variant.m3u8
 #EXTINF:-1 tvg-id="TV5MondeStyle.fr" tvg-name="TV5Monde Style" tvg-logo="https://i.imgur.com/cwC7Q2V.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TV5Monde Style",TV5Monde Style
 http://103.190.232.129/stream/tvb/style/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg
+#EXTINF:-1 tvg-id="TV5MondeStyle.fr" tvg-name="TV5Monde Style" tvg-logo="https://i.imgur.com/cwC7Q2V.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TV5Monde Style",TV5Monde Style
+http://103.190.232.129/stream/tvb/style?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg
 #EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Rai Storia" x-quality="1080P",Rai Storia
 http://team-tv.co:81/raistoria/index.m3u8
+#EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Rai Storia" x-quality="1080P",Rai Storia
+https://d3k8wzt41aflvx.cloudfront.net/RAIStoria/Live.m3u8
+#EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Rai Storia",Rai Storia
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990
 #EXTINF:-1 tvg-id="[SVT2HD].SVT2.HD.se" tvg-name="SVT2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/nordic/sweden/svt2-se.png" group-title="文化艺术" source="Gary_s_club",SVT2
 https://tgbot-sub.sharewithyou.dpdns.org/live/XD_7_riYz7o3xiMHi6KU3WSuT1uMBP2ArpYlfdxr4-JoPQo4Wv_cx9FjGnmzPDo6sqI1CTVF-DfydzqMraQ6MGVmGJI_W725UcuUxoMTfbUgaKLg9oB_uro_TwHCQwng3WPU2d4mQhQ074K94394eTQHV58efdBe-egHZMLPOl3KhyPbcsYMV6g7d-icLRazPGRML2kJbH1kjgiE484NE9JxntircqDtZ7F7MsOQR-tLIaWqU40n72SEG2xcRuv1_w_HKBN5XlY0F01CJetPgF6MZ_KhOc6OhND-ZMwhYUcpb6W6C6uj1mgiAIfvnL_9KVSuJEk.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="NPO.2.nl" tvg-name="NPO 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/netherlands/npo2-nl.png" group-title="文化艺术" source="Gary_s_club",NPO 2
@@ -787,8 +901,14 @@ https://tvpi.bartek.lol/tvpdokument.m3u8
 https://tgbot-sub.sharewithyou.dpdns.org/live/4AeyBPcME1rUf3OG_sIU4b-ywvNLWZXq_suSSjmFAuwlqhkFkhys5Qt6CNB8fp2Eo9GXwWVbAXoYHAn_8JLusD_kY2n1ri3paLLnepeQBT8e5davCA5ywebbP9uTBryOBGQ5f_zvzgNVoDaAC9dluH0AhrYPx_E0ahGzuntHtEm_eHXHid-SiwYDrWFv4cDdQobHD6LTZSAtgboncnwj-cVxF4ea9rgk3KiDN1gyKsv6MTIVZP2sIl7_9M7PRP3MNDO4TWfrHKsfhZw1dA_OoB6derDw0D4Ml979QAPLi-LeqOeOm-kc0m0uVRG0gdbt.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="TVRCultural.ro" tvg-name="TVR Cultural" tvg-logo="https://i.imgur.com/U9i70C9.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TVR Cultural",TVR Cultural
 https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVRCultural.ro" tvg-name="TVR Cultural" tvg-logo="https://i.imgur.com/U9i70C9.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TVR Cultural",TVR Cultural
+https://hls01ns.antenaplay.ro/hls/tvr-cultural-sd/index.m3u8
 #EXTINF:-1 tvg-id="BNT2.bg" tvg-name="BNT 2" tvg-logo="https://i.imgur.com/FyTUr9Q.png" group-title="文化艺术" source="IPTVorg" x-origin-name="BNT 2" x-quality="1080P",BNT 2
 https://shift03.isp.bg/BNT2_HD/index.m3u8
+#EXTINF:-1 tvg-id="BNT2.bg" tvg-name="BNT 2" tvg-logo="https://i.imgur.com/FyTUr9Q.png" group-title="文化艺术" source="IPTVorg" x-origin-name="BNT 2" x-quality="1080P",BNT 2
+http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_2/index.m3u8
+#EXTINF:-1 tvg-id="BNT2.bg" tvg-name="BNT 2" tvg-logo="https://i.imgur.com/FyTUr9Q.png" group-title="文化艺术" source="IPTVorg" x-origin-name="BNT 2",BNT 2
+http://213.91.179.28:8000/play/a049
 #EXTINF:-1 tvg-id="SuspilneKultura.ua" tvg-name="Suspilne Kultura" tvg-logo="https://i.imgur.com/hHMJV8e.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Suspilne. Kultura",Suspilne Kultura
 https://cdn15.live-tv.cloud/suspilne/kultura-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="RTP2.pt" tvg-name="RTP 2" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtp2_2026.png" group-title="文化艺术" source="IPTVorg" x-origin-name="RTP 2" x-quality="720P",RTP 2
@@ -869,6 +989,8 @@ https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-60b0f65c0c8f
 https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-id="QwestTVJazzBeyond.fr" tvg-name="Qwest TV Jazz & Beyond" tvg-logo="https://i.imgur.com/89yWH5L.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Qwest TV Jazz & Beyond" x-quality="1080P",Qwest TV Jazz & Beyond
 https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv/playlist/samsungau-qwestjazz-samsungtv/playlist.m3u8
+#EXTINF:-1 tvg-id="QwestTVJazzBeyond.fr" tvg-name="Qwest TV Jazz & Beyond" tvg-logo="https://i.imgur.com/89yWH5L.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Qwest TV Jazz & Beyond" x-quality="720P",Qwest TV Jazz & Beyond
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/qwestAAAA-qwestjazz-uk-samsungtv/playlist.m3u8
 #EXTINF:-1 tvg-id="HistoryHit.uk" tvg-name="History Hit" tvg-logo="https://i.imgur.com/ulHoqlP.png" group-title="文化艺术" source="Samsung_TV_Plus" x-origin-name="History Hit",History Hit
 https://jmp2.uk/stvp-GBBA2200005ZA
 #EXTINF:-1 tvg-id="HistoryHit.uk" tvg-name="History Hit" tvg-logo="https://i.imgur.com/ulHoqlP.png" group-title="文化艺术" source="Plex" x-origin-name="History Hit",History Hit
@@ -881,10 +1003,18 @@ https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-5f74cf83ffbe
 https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraDocumentary.qa" tvg-name="Al Jazeera Documentary" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Al Jazeera Documentary" x-quality="1080P",Al Jazeera Documentary
 https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraDocumentary.qa" tvg-name="Al Jazeera Documentary" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Al Jazeera Documentary" x-quality="1080P",Al Jazeera Documentary
+https://live-hls-apps-ajd-v3-fa.getaj.net/AJD/index.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraDocumentary.qa" tvg-name="Al Jazeera Documentary" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Al Jazeera Documentary" x-quality="1080P",Al Jazeera Documentary
+https://live-hls-web-ajd-fa.thehlive.com/AJD/index.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraDocumentary.qa" tvg-name="Al Jazeera Documentary" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Al Jazeera Documentary" x-quality="1080P",Al Jazeera Documentary
+https://live-hls-web-ajd.getaj.net/AJD/index.m3u8
 #EXTINF:-1 tvg-id="AsharqDocumentary.sa" tvg-name="Asharq Documentary" tvg-logo="https://i.imgur.com/v6VsFEt.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Asharq Documentary" x-quality="1080P",Asharq Documentary
 https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="CNAOriginals.sg" tvg-name="CNA Originals" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/500px-CNA_new_logo.svg.png" group-title="文化艺术" source="IPTVorg" x-origin-name="CNA Originals" x-quality="1080P",CNA Originals
 https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CNAOriginals.sg" tvg-name="CNA Originals" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/500px-CNA_new_logo.svg.png" group-title="文化艺术" source="IPTVorg" x-origin-name="CNA Originals" x-quality="1080P",CNA Originals
+https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="RTHK TV 32" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/rthk-tv-32-hk.png" group-title="文化艺术" source="Gary_s_club",RTHK TV 32
 https://tgbot-sub.sharewithyou.dpdns.org/live/41ynwksDteD8XWZQTXVpmilA0di_pI9vuQ5hFVTDSlIRCamBhHroMWdePIef6kchBE1r13xFTmKNVV6PSWfgQDuZ7pNfJ8CbyNnTiRfjpOO5NOOmGzR6B7ENkHHCSce3K-Zj1ckeEg6q-Dh7lm51CK-0RpVwV130E9nbSRKGETGACU1aPTuVFea8h6nzZy5RzXWM76k2pIMNRmtEkZAfTidxZk1_WgmWuW6FOCnALPRyny3N-dg20ggIcbl6qtafNQL5dzOEV9N4s0CNNQjo4tXnpn_9gKcHYy_w6WQL8ROJKQ.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="RTHK TV 32" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/hong-kong/rthk-tv-32-hk.png" group-title="文化艺术" source="IPTVorg" x-origin-name="RTHK TV 32 (港台電視32)" x-quality="1080P",RTHK TV 32
@@ -897,6 +1027,10 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/tKI4r8SguFVaUOxrQSi6RTYB6YAxAehDzi
 https://tgbot-sub.sharewithyou.dpdns.org/live/ILCz9zDKofQMKPv7ybq-xRh3Myvo-_Wm07F2k7Ss4gS4k_wgPPimiS2utoaXw3DdB4DkDHet4zzt1D5j0D9shdp21TNG7QApkt6iQgmarTWzHqlAEowEK-NWW7wx2TIblvRREKDmwTe9JOPcKSc2LpxiWcCd30O90HeeimHAcYi0dYv-En5akb4mSqOc1Mvdgw9UQ2xN_cwljRO-41ZWexq9lYiqr4YPbib7IMmw1ForLfQuwFLsxNmronOUQ6Hhxc2LS7Se1qI1PWkmVZtOLGmsvOctIE5z79o3BTg0UlqVOe-fjdrEoetj7wTvjkZgVjStz4_46W7-55c6qW1MpQ.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="Fashion.TV.fr" tvg-name="FashionTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/47127441-d5b6-42a3-b641-a7c076d20940/Fashion_PNG_w__transparent_background__All_white_Logo_for_Attribution__-_Yuri_Alexandrov.png" group-title="文化艺术" source="Plex" x-origin-name="FashionTV",FashionTV
 https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=cdkCCzSxyWDGpmgNKhx3
+#EXTINF:-1 tvg-id="Fashion.TV.fr" tvg-name="FashionTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/47127441-d5b6-42a3-b641-a7c076d20940/Fashion_PNG_w__transparent_background__All_white_Logo_for_Attribution__-_Yuri_Alexandrov.png" group-title="文化艺术" source="Plex" x-origin-name="FashionTV",FashionTV
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=cdkCCzSxyWDGpmgNKhx3
+#EXTINF:-1 tvg-id="Fashion.TV.fr" tvg-name="FashionTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/47127441-d5b6-42a3-b641-a7c076d20940/Fashion_PNG_w__transparent_background__All_white_Logo_for_Attribution__-_Yuri_Alexandrov.png" group-title="文化艺术" source="Plex" x-origin-name="FashionTV",FashionTV
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6490c01f3b3ce9e1aaad95be/?X-Plex-Token=cdkCCzSxyWDGpmgNKhx3
 #EXTINF:-1 tvg-id="Planète+.ch" tvg-name="Planète+" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/planete-plus-fr.png" group-title="文化艺术" source="Gary_s_club",Planète+
 https://tgbot-sub.sharewithyou.dpdns.org/live/24BEOEAQqcPf3gB9ggX-cE2ALdly_EV1GvYhL6TeHaKNLa2Jkl4rHM4EfJ3wa-yq6Zp49hY9T9gUiWiaXGyvrEPpLyjXBLp2PA2KTAee0zyZ9gWALMLu0dtw8quxXF2tbZuJxuI8KQssnpbTA3qWcSZ26U1-mEu78IJmKQxwCKmVewI3QmRsWyyiGWB4MCPzxx-WPxQmp4q6EwQfSOThiB-mVmB0LnSn4SlIBbULOLSWmetlLLh5WTwhKMX8PEnCMaripg3zoieP8qsiHT1j8WRAd-w7UY_17l6ES_1VH_jVZ8p9jscD8g.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="CANAL+DOCS.fr" tvg-name="CANAL+ Docs" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/canal-plus-docs-fr.png" group-title="文化艺术" source="Gary_s_club",CANAL+ Docs
@@ -907,14 +1041,28 @@ https://tgbot-sub.sharewithyou.dpdns.org/live/ME9uca8c9Gp1reSGBUfOzSnwDHww8__myq
 https://tgbot-sub.sharewithyou.dpdns.org/live/muOWMJ6ZIJ7PxgSg1pYqtpPKw9Es5LP6tiSkEM0rVIU059fnupU6biSHzPngcMYJdA_2kM19oVq-4J-EAIzVfP06CDReYh-UDYYnJUjAMy03HDXvnSJD-4yjK5IQ5I27WeCT3_pQtfM8KEToUaDd_bfvlWC34YQMPpPlgu-Zk3OG61OjouLRTxn_8za33uR7NJ-WfNAUPaQ3WicrkzuRl2HGKVzbrIYRvPFawP3wxeFukM9VHmZbNGPqL-n_ab1BVZIMcnzbSaQEmnKACUwYsEpJElm15m_Pona66x9zeTKBr_FHxC0xJJSIr5MiucjotNxBLA.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="RMC.Découverte.fr" tvg-name="RMC Découverte" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rmc-decouverte-fr.png" group-title="文化艺术" source="Samsung_TV_Plus" x-origin-name="RMC Découverte",RMC Découverte
 https://jmp2.uk/stvp-FRBD4100008QS
+#EXTINF:-1 tvg-id="RMC.Découverte.fr" tvg-name="RMC Découverte" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/rmc-decouverte-fr.png" group-title="文化艺术" source="Samsung_TV_Plus" x-origin-name="RMC Découverte",RMC Découverte
+https://jmp2.uk/stvp-CH500003EH
 #EXTINF:-1 tvg-id="AutenticHistory.de" tvg-name="Autentic History" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png" group-title="文化艺术" source="Samsung_TV_Plus" x-origin-name="Autentic History",Autentic History
 https://jmp2.uk/stvp-GB3200005SO
 #EXTINF:-1 tvg-id="AutenticHistory.de" tvg-name="Autentic History" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Autentic History" x-quality="1080P",Autentic History
 https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
+#EXTINF:-1 tvg-id="AutenticHistory.de" tvg-name="Autentic History" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Autentic History" x-quality="720P",Autentic History
+https://autentic-autentichistory-1-gb.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" tvg-logo="https://i.ibb.co/nm0jXMM/cultura-3x.png" group-title="文化艺术" source="Pluto_TV" x-origin-name="TV Cultura",TV Cultura
+https://jmp2.uk/plu-62e010e6cd663f0007e57dc8.m3u8
 #EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" tvg-logo="https://i.ibb.co/nm0jXMM/cultura-3x.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TV Cultura" x-quality="720P",TV Cultura
 http://45.177.114.115/TV_CULTURA/index.m3u8
+#EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" tvg-logo="https://i.ibb.co/nm0jXMM/cultura-3x.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TV Cultura" x-quality="720P",TV Cultura
+http://170.83.16.50/CULTURA/index.m3u8
+#EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" tvg-logo="https://i.ibb.co/nm0jXMM/cultura-3x.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TV Cultura" x-quality="720P",TV Cultura
+http://170.84.165.204/CULTURA_HD/index.m3u8
+#EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" tvg-logo="https://i.ibb.co/nm0jXMM/cultura-3x.png" group-title="文化艺术" source="IPTVorg" x-origin-name="TV Cultura" x-quality="720P",TV Cultura
+http://186.219.52.187/cultura/index.m3u8
 #EXTINF:-1 tvg-id="OmanTVCultural.om" tvg-name="Oman TV Cultural" tvg-logo="https://i.imgur.com/b38wNPK.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Oman Althakafia" x-quality="1080P",Oman TV Cultural
 https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="OmanTVCultural.om" tvg-name="Oman TV Cultural" tvg-logo="https://i.imgur.com/b38wNPK.png" group-title="文化艺术" source="IPTVorg" x-origin-name="Oman TV Cultural" x-quality="1080P",Oman TV Cultural
+http://edge01.cdn.omxx.net/live/ar/om/xx/oman_culture/index.m3u8
 #EXTINF:-1 tvg-id="HBO.East.us2" tvg-name="HBO" tvg-logo="https://logos.sharewithyou.dpdns.org/logos/HBO.svg" group-title="影视剧集" source="Gary_s_club",HBO
 https://tgbot-sub.sharewithyou.dpdns.org/live/l0EJCG7RAhGp7MPO23POwB8psSDpdv6W1ZCGHyZrlDYNAVK4ZXxkbapg4O3myKaVEPfj1aSug19cn1QMlqYPP16ZKqEfgua-5HGdDBgN-fc94L8P3Rt06-aQlzN4gId1VDHhXAApaTZv241S_10jWsNAithGnJiMJIGfCEcuXaAyQK908cJi0nY6nEiue90a5RTG8omtapWzZNm0ACWdfah7_hzQjUEHd2Ru3_h4QXAH3ghatCC2BhiJBFVrzndcdxrEXTzn-Y-_Zfcc8ldm9hni3zZXoAMOoOIstNGMX4u9x1gKhrVqsQ.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="Cinemax.us" tvg-name="Cinemax" tvg-logo="https://logos.sharewithyou.dpdns.org/logos/Cinemax.svg" group-title="影视剧集" source="Gary_s_club",Cinemax
