@@ -15,16 +15,16 @@ https://jmp2.uk/stvp-GBBD8000016N
 http://212.5.144.156:8080/cnn/index.m3u8
 #EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnn-us.png" group-title="政治经济" source="IPTVorg" x-origin-name="CNN" x-quality="720P",CNN
 https://tvsen6.aynaott.com/cnn/index.m3u8
-#EXTINF:-1 tvg-id="CBSNews247.us" tvg-name="CBS News 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" group-title="政治经济" source="Samsung_TV_Plus" x-origin-name="CBS News 24/7",CBS News 24/7
-https://jmp2.uk/stvp-CA390002621
-#EXTINF:-1 tvg-id="CBSNews247.us" tvg-name="CBS News 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" group-title="政治经济" source="Samsung_TV_Plus" x-origin-name="CBS News 24/7",CBS News 24/7
-https://jmp2.uk/stvp-USBA370000104
-#EXTINF:-1 tvg-id="CBSNews247.us" tvg-name="CBS News 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" group-title="政治经济" source="Pluto_TV" x-origin-name="CBS News 24/7",CBS News 24/7
-https://jmp2.uk/plu-5a6b92f6e22a617379789618.m3u8
-#EXTINF:-1 tvg-id="CBSNews247.us" tvg-name="CBS News 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" group-title="政治经济" source="Pluto_TV" x-origin-name="CBS News 24/7",CBS News 24/7
-https://jmp2.uk/plu-6231eb3865be650007f59595.m3u8
-#EXTINF:-1 tvg-id="CBSNews247.us" tvg-name="CBS News 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" group-title="政治经济" source="IPTVorg" x-origin-name="CBS News 24/7" x-quality="720P",CBS News 24/7
-https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW" tvg-logo="https://i.imgur.com/JZt2qh5.png" group-title="政治经济" source="Samsung_TV_Plus" x-origin-name="NBC News NOW",NBC News NOW
+https://jmp2.uk/stvp-CAAJ2700011IF
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW" tvg-logo="https://i.imgur.com/JZt2qh5.png" group-title="政治经济" source="Samsung_TV_Plus" x-origin-name="NBC News NOW",NBC News NOW
+https://jmp2.uk/stvp-USBB2200014DK
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW" tvg-logo="https://i.imgur.com/JZt2qh5.png" group-title="政治经济" source="Pluto_TV" x-origin-name="NBC News NOW",NBC News NOW
+https://jmp2.uk/plu-5df97894467dfa00091c873c.m3u8
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW" tvg-logo="https://i.imgur.com/JZt2qh5.png" group-title="政治经济" source="Xumo" x-origin-name="NBC News NOW",NBC News NOW
+https://d4whmvwm0rdvi.cloudfront.net/10007/99991247/hls/master.m3u8?ads.xumo_channelId=99991247&ads.asnw=169843&ads.afid=137704898&ads.sfid=16772607&ads.csid=xumo_web_NBCNewsNOW_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=21cb7e94-7385-4599-bdb4-17c64a5148c0&ads._fw_vcid2=512116:21cb7e94-7385-4599-bdb4-17c64a5148c0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=News,N,DN,Local,LocalNews,News-Local&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=1828&ads.xumo_contentName=NBCNewsNOW&ads.xumo_providerId=1828&ads.xumo_providerName=NBCNewsNOW&ads.channelId=99991247&ads._fw_ifa_type=
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW" tvg-logo="https://i.imgur.com/JZt2qh5.png" group-title="政治经济" source="IPTVorg" x-origin-name="NBC News NOW" x-quality="1080P",NBC News NOW
+https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001
 #EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-name="ABC News Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="政治经济" source="Samsung_TV_Plus" x-origin-name="ABC News Live",ABC News Live
 https://jmp2.uk/stvp-USBC39000171G
 #EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-name="ABC News Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="政治经济" source="Pluto_TV" x-origin-name="ABC News Live",ABC News Live
@@ -47,8 +47,8 @@ http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
 https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89542_dark_360w_270h.png" group-title="政治经济" source="IPTVorg" x-origin-name="BBC News UK HD" x-quality="720P",BBC News
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="BBCArabic.uk" tvg-name="BBC Arabic" tvg-logo="https://i.imgur.com/ScyTG6P.png" group-title="政治经济" source="IPTVorg" x-origin-name="BBC Arabic" x-quality="720P",BBC Arabic
-https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-id="Kan11.il" tvg-name="Kan 11" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png" group-title="政治经济" source="IPTVorg" x-origin-name="Kan 11" x-quality="1080P",Kan 11
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="GBBD4900001RG" tvg-name="Reuters" tvg-logo="https://provider-static.plex.tv/epg/cms/production/8cf9c131-2d92-4d91-86b1-22ef458d703f/reuters_reutersnow_1RDX.png" group-title="政治经济" source="Gary_s_club",Reuters
 https://tgbot-sub.sharewithyou.dpdns.org/live/6bfVRv400OBpqn9SaPm5MRjtduG95OUSHABAR_D70aoZr5iw5bQEg9TnTaZQRqern0ITjpTzzrTIoLotXKcrXSCQgvTLcFN01TpkcyF13rom1nloTt9o6LKdTYhybG6nV6o17cnSOnQjs8V6Y7K9lFoMzL-ypeeEnawDbYGF0ipPwhqU3I0SSMLhf4fp--tlk3y--8YvC-z_rMFjAQbkHntXHulNF8NWRuSuQp-IeSR4X5BbOfR-C-T7_2PU6qh1Wfpf5T0wh8Ya9LuS65fO2DK2PR16h63RJD-C0KcMBooxwOQtckCKB96jn3AjRnUcvdrNgSmG-mL3ECbZ-oJ_g0b_dTt7nzX3hSrpjpqLJyxVzKadUfNE6wDjSCRMpb6JwKtsRyLpvjpR8WT3ZWrFuFBR2FWbBDq8gJo.m3u8?u=5834683481
 #EXTINF:-1 tvg-id="GBBD4900001RG" tvg-name="Reuters" tvg-logo="https://provider-static.plex.tv/epg/cms/production/8cf9c131-2d92-4d91-86b1-22ef458d703f/reuters_reutersnow_1RDX.png" group-title="政治经济" source="Samsung_TV_Plus" x-origin-name="Reuters",Reuters
